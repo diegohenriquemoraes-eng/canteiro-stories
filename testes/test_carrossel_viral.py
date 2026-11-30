@@ -37,7 +37,9 @@ class SlidesDaLegenda(unittest.TestCase):
         self.assertEqual(slides[0], "“Se fechar hoje eu faço desconto”")
         self.assertIn("1. Pagamento à vista\n2. Entrada maior", slides)
         self.assertTrue(slides[-1].startswith("Teu vendedor oferece desconto"))
-        self.assertTrue(slides[-1].endswith("Comenta AMOSTRA que eu te mando uma ficha de cada passo, de graça"))
+        self.assertTrue(slides[-1].endswith(
+            "Comenta CADERNO que eu te envio no direct o link do Caderno do Vendedor e da Venda Blindada"))
+        self.assertNotIn("AMOSTRA", " ".join(slides))
         texto = "\n".join(slides)
         for fora in ("Pegou a visão", "Siga o @", "Desenvolvo empresas", "#desconto"):
             self.assertNotIn(fora, texto)
@@ -52,6 +54,9 @@ class SlidesDaLegenda(unittest.TestCase):
         self.assertNotEqual(c["legenda"], LEGENDA)
         self.assertIn(cv.ABERTURA, c["legenda"])
         self.assertEqual(c["hora"], "12:20")
+        self.assertIn("Comenta CADERNO", c["legenda"])
+        self.assertNotIn("MARGEM", c["legenda"])
+        self.assertNotIn("AMOSTRA", c["legenda"])
 
 
 # 06/11/2026: a legenda citava "essa pergunta" e a pergunta só existia na fala do vídeo
@@ -121,6 +126,7 @@ class Trava(unittest.TestCase):
         slides, palavra = cv.slides_da_legenda(LEGENDA_DO_DIA)
         self.assertEqual(palavra, "INDICACAO")
         self.assertEqual(cv.problemas(slides), [])
+        self.assertIn("Comenta CADERNO", slides[-1])
         self.assertIn("Quantas indicações prometidas", slides[-1])
 
     def test_curto_demais_reprova(self):

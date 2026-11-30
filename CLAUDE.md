@@ -556,6 +556,10 @@ Fica a rotina leve: fato 08:50, caixinha do Plantão da Objeção (mesmo quadro 
 ## Carrossel todo dia, do Reel do dia (06/11/2026)
 
 **Pedido do Diego em 06/11/2026: volta a ser 1 carrossel por dia, 12h30, com o tema de um dos vídeos do dia.**
+**30/11/2026: o último slide e a legenda do carrossel chamam CADERNO** (pedido do Diego; de 23/11 a 30/11 era AMOSTRA).
+`CTA_CADERNO` no `carrossel_viral.py`. O robô `Projetosno-amostra` manda no direct o link do combo Caderno do Vendedor +
+Venda Blindada a quem comenta a palavra.
+
 `carrossel_viral.py` (passo do `carrossel.yml`, antes do `carrossel.py`) pega os Reels de hoje, o mais cedo
 primeiro (o das 09h), depois os das últimas 24 h, transforma a legenda em slides e grava em `docs/carrosseis_virais.json`.
 O carrossel do app (Notas, `docs/carrosseis.json`) tem preferência no dia dele.
