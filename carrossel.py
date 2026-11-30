@@ -75,7 +75,7 @@ ATRASO_MAX_MIN = 360
 
 # ---- desenho: cópia fiel de docs/carrossel.html (canvas) --------------------
 L, A = 1080, 1350
-NAVY, CHAMP, BRANCO = (7, 16, 37), (211, 255, 40), (255, 255, 255)
+NAVY, CHAMP, BRANCO = (7, 16, 37), (194, 168, 119), (255, 255, 255)
 # 09/11/2026 (Diego): todo carrossel de hoje em diante sai com FUNDO PRETO e LETRA BRANCA
 # (identidade preto e dourado do Venda na Obra). O filete e o número da página seguem dourados.
 PRETO, CAIXA, APAGADO = (10, 10, 10), (30, 30, 30), (160, 160, 160)
