@@ -1,5 +1,9 @@
 # Canteiro Venda na Obra — Stories agendados no @vendanaobra
 
+> **01/12/2026, pedido do Diego: "story não quero mais motor".** Desligados: Publicar Story, Story fato do dia,
+> Publicar foto no feed e Renovar token. **Fica só o carrossel diário das 12h20** (Publicar carrossel + Relógio do
+> carrossel + Testes), que fecha com "Comenta CADERNO"; quem responde CADERNO é o `vno-amostra`.
+
 Pipeline de agendamento de **Stories** (o app do Instagram não agenda Story).
 O Diego sobe as mídias de manhã pelo navegador do celular e cada uma vai ao ar
 no horário marcado, sem ele tocar no aparelho durante o dia. Uso no `README.md`.
