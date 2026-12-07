@@ -562,12 +562,12 @@ Fica a rotina leve: fato 08:50, caixinha do Plantão da Objeção (mesmo quadro 
 Pedido do Diego em 07/12/2026: o carrossel de frase em 5 slides tinha ~6 salvos+compartilhamentos por mil
 alcançados, contra ~15 do formato "Dando nota" de outubro. Agora **5 dias de A ("Dando nota de 0 a 10",
 8 slides) e 2 dias de C ("Lista para salvar", 9 slides), C na terça e na sexta**, sempre do tema do Reel das
-09h20 do dia. Conteúdo escrito à mão em `conteudo_formatos.py` (08/12 a 31/12), gravado em
+09h20 do dia. Conteúdo escrito à mão em `conteudo_formatos.py` (08/12 a 31/12) e `conteudo_2027_01.py` (janeiro, temas próprios escritos em 07/12, que valem também para os Reels das 09h20), gravado em
 `docs/carrosseis_formatos.json` por `python conteudo_formatos.py` (que confere travessão, ponto e vírgula,
 ponto final, frase começando com E/Mas/Ou e CADERNO no último slide). Desenho em `formatos.py`. **Teste de fundo de 08 a
 21/12 (Diego, 07/12): dia sim, dia não, começando escuro** (campo `tema` de cada dia; depois de 21/12 fica escuro).
 Régua em 22/12: salvos+compartilhamentos por mil alcançados, escuro × claro, dentro do mesmo formato. Dia com formato: o `carrossel.py` publica ele e o `carrossel_viral.py` não entra.
-**Pauta de 01/01 em diante: escrever os dias novos em `conteudo_formatos.py` antes de 31/12**, senão volta o
+**Fevereiro em diante: escrever os dias novos (um arquivo `conteudo_AAAA_MM.py` no mesmo padrão) antes de 31/01**, senão volta o
 automático de 5 slides. Estudo e as 3 opções: `Perffec\Claude\Instagram-vendanaobra\Carrossel-3-opcoes-2026-12-07\`.
 
 ## Carrossel todo dia, do Reel do dia (06/11/2026)

@@ -286,6 +286,12 @@ C = {
 }
 
 
+# Janeiro de 2027 (escrito em 07/12/2026): temas próprios, que valem também para os Reels das 09h20.
+from conteudo_2027_01 import A as _A_JAN, C as _C_JAN  # noqa: E402
+
+A.update(_A_JAN)
+C.update(_C_JAN)
+
 def legenda(partes: list[str], pergunta: str) -> str:
     return "\n\n".join(partes + [pergunta, CTA, BIO, TAGS])
 

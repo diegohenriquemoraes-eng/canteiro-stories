@@ -2013,5 +2013,2606 @@
    "A sua proposta é diferente das outras no papel?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
   ],
   "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-01",
+  "dow": "Sex",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 tarefas para começar janeiro vendendo antes de esperar o cliente ligar",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 tarefas para começar janeiro vendendo",
+    "destaque": "antes de esperar o cliente ligar"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Janeiro não começa quando o cliente liga\n\nComeça quando você retoma o que ficou parado",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Revise os orçamentos parados",
+    "texto": "Cada um é uma obra que já confiou em você para pedir preço",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Ligue para quem pediu janeiro",
+    "texto": "Quem disse ‘depois das festas’ está esperando a sua ligação",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Atualize a validade das propostas",
+    "texto": "Proposta vencida é motivo para retomar a conversa",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Organize as fotos das obras recentes",
+    "texto": "Obra recente é a prova mais forte do mês",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Marque as visitas da semana",
+    "texto": "Agenda vazia na segunda-feira vira semana perdida",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Revise os orçamentos parados",
+      "Orçamentos parados"
+     ],
+     [
+      "Ligue para quem pediu janeiro",
+      "Quem pediu janeiro"
+     ],
+     [
+      "Atualize a validade das propostas",
+      "Validade das propostas"
+     ],
+     [
+      "Organize as fotos das obras recentes",
+      "Fotos das obras recentes"
+     ],
+     [
+      "Marque as visitas da semana",
+      "Visitas marcadas"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantos orçamentos parados você tem para retomar em janeiro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 tarefas para começar janeiro vendendo antes de esperar o cliente ligar\n\nJaneiro não começa quando o cliente liga\nComeça quando você retoma o que ficou parado\n\n1. Revise os orçamentos parados\nCada um é uma obra que já confiou em você para pedir preço\n\n2. Ligue para quem pediu janeiro\nQuem disse ‘depois das festas’ está esperando a sua ligação\n\n3. Atualize a validade das propostas\nProposta vencida é motivo para retomar a conversa\n\n4. Organize as fotos das obras recentes\nObra recente é a prova mais forte do mês\n\n5. Marque as visitas da semana\nAgenda vazia na segunda-feira vira semana perdida\n\nSalve para consultar antes da próxima negociação\n\nQuantos orçamentos parados você tem para retomar em janeiro?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 tarefas para começar janeiro vendendo antes de esperar o cliente ligar",
+   "Janeiro não começa quando o cliente liga\n\nComeça quando você retoma o que ficou parado",
+   "1. Revise os orçamentos parados\n\nCada um é uma obra que já confiou em você para pedir preço",
+   "2. Ligue para quem pediu janeiro\n\nQuem disse ‘depois das festas’ está esperando a sua ligação",
+   "3. Atualize a validade das propostas\n\nProposta vencida é motivo para retomar a conversa",
+   "4. Organize as fotos das obras recentes\n\nObra recente é a prova mais forte do mês",
+   "5. Marque as visitas da semana\n\nAgenda vazia na segunda-feira vira semana perdida",
+   "Revise os orçamentos parados: Orçamentos parados\nLigue para quem pediu janeiro: Quem pediu janeiro\nAtualize a validade das propostas: Validade das propostas\nOrganize as fotos das obras recentes: Fotos das obras recentes\nMarque as visitas da semana: Visitas marcadas",
+   "Quantos orçamentos parados você tem para retomar em janeiro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-02",
+  "dow": "Sáb",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“O orçamento venceu, mas mantém o valor?”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“O orçamento venceu, mas mantém o valor?”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Mantenho, sem problema",
+    "comentario": "Você ensinou que a validade do orçamento não vale nada",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Venceu, agora é o preço novo",
+    "comentario": "Correto, mas seco: o cliente sente que perdeu e vai pesquisar de novo",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Vou ver se consigo segurar",
+    "comentario": "O cliente fica esperando, e o preço fica sem dono",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Seguro o valor até sexta, se a gente assinar até lá",
+    "comentario": "A validade vira motivo para decidir, não para discutir",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Validade sem consequência é só uma data no papel\n\nQuando você segura o valor com prazo curto, a decisão volta para a mesa"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Coloque validade em todo orçamento e use a data como motivo para retomar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantos orçamentos seus venceram sem resposta em dezembro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “O orçamento venceu, mas mantém o valor?”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Mantenho, sem problema”\nVocê ensinou que a validade do orçamento não vale nada\n\nNota 2: “Venceu, agora é o preço novo”\nCorreto, mas seco: o cliente sente que perdeu e vai pesquisar de novo\n\nNota 5: “Vou ver se consigo segurar”\nO cliente fica esperando, e o preço fica sem dono\n\nNota 10: “Seguro o valor até sexta, se a gente assinar até lá”\nA validade vira motivo para decidir, não para discutir\n\nValidade sem consequência é só uma data no papel\n\nQuando você segura o valor com prazo curto, a decisão volta para a mesa\n\nPara usar amanhã: Coloque validade em todo orçamento e use a data como motivo para retomar\n\nQuantos orçamentos seus venceram sem resposta em dezembro?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “O orçamento venceu, mas mantém o valor?”",
+   "Nota 0: Mantenho, sem problema\n\nVocê ensinou que a validade do orçamento não vale nada",
+   "Nota 2: Venceu, agora é o preço novo\n\nCorreto, mas seco: o cliente sente que perdeu e vai pesquisar de novo",
+   "Nota 5: Vou ver se consigo segurar\n\nO cliente fica esperando, e o preço fica sem dono",
+   "Nota 10: Seguro o valor até sexta, se a gente assinar até lá\n\nA validade vira motivo para decidir, não para discutir",
+   "Validade sem consequência é só uma data no papel\n\nQuando você segura o valor com prazo curto, a decisão volta para a mesa",
+   "Coloque validade em todo orçamento e use a data como motivo para retomar",
+   "Quantos orçamentos seus venceram sem resposta em dezembro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-03",
+  "dow": "Dom",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Vou esperar o preço baixar”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Vou esperar o preço baixar”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Tudo bem, quando quiser me chama",
+    "comentario": "Você concordou que o preço vai baixar, e ele vai esperar sentado",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Preço de obra só sobe",
+    "comentario": "Pode ser verdade, mas soa como pressão de vendedor",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Posso avisar se aparecer alguma promoção",
+    "comentario": "Gentil, mas você confirmou que vale a pena esperar",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "O que faria você não esperar mais? Me conta que eu vejo o que dá para resolver hoje",
+    "comentario": "Você descobre o motivo real por trás da espera",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Quem diz que vai esperar o preço baixar quase sempre está esperando outra coisa\n\nCom a pergunta certa, o motivo aparece: dinheiro, insegurança ou outra proposta"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando o cliente quiser esperar, pergunte o que faria ele decidir agora"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Algum cliente seu esperou o preço baixar e voltou?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Vou esperar o preço baixar”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Tudo bem, quando quiser me chama”\nVocê concordou que o preço vai baixar, e ele vai esperar sentado\n\nNota 2: “Preço de obra só sobe”\nPode ser verdade, mas soa como pressão de vendedor\n\nNota 5: “Posso avisar se aparecer alguma promoção”\nGentil, mas você confirmou que vale a pena esperar\n\nNota 10: “O que faria você não esperar mais? Me conta que eu vejo o que dá para resolver hoje”\nVocê descobre o motivo real por trás da espera\n\nQuem diz que vai esperar o preço baixar quase sempre está esperando outra coisa\n\nCom a pergunta certa, o motivo aparece: dinheiro, insegurança ou outra proposta\n\nPara usar amanhã: Quando o cliente quiser esperar, pergunte o que faria ele decidir agora\n\nAlgum cliente seu esperou o preço baixar e voltou?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Vou esperar o preço baixar”",
+   "Nota 0: Tudo bem, quando quiser me chama\n\nVocê concordou que o preço vai baixar, e ele vai esperar sentado",
+   "Nota 2: Preço de obra só sobe\n\nPode ser verdade, mas soa como pressão de vendedor",
+   "Nota 5: Posso avisar se aparecer alguma promoção\n\nGentil, mas você confirmou que vale a pena esperar",
+   "Nota 10: O que faria você não esperar mais? Me conta que eu vejo o que dá para resolver hoje\n\nVocê descobre o motivo real por trás da espera",
+   "Quem diz que vai esperar o preço baixar quase sempre está esperando outra coisa\n\nCom a pergunta certa, o motivo aparece: dinheiro, insegurança ou outra proposta",
+   "Quando o cliente quiser esperar, pergunte o que faria ele decidir agora",
+   "Algum cliente seu esperou o preço baixar e voltou?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-04",
+  "dow": "Seg",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Minha obra é simples, não precisa de tudo isso”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Minha obra é simples, não precisa de tudo isso”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Então eu tiro algumas coisas",
+    "comentario": "Você cortou a obra sem saber o que ele quer dizer com simples",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Precisa sim, confia em mim",
+    "comentario": "Confiança se ganha mostrando, não pedindo",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Posso fazer uma versão básica",
+    "comentario": "Caminho possível, mas você ofereceu antes de entender",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "O que é simples para você? Me fala o que não pode dar problema que eu mostro o que fica e o que sai",
+    "comentario": "Você entende a obra dele antes de mexer na proposta",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Simples, para o cliente, é o que funciona sem dor de cabeça\n\nQuando você pergunta, descobre o que é essencial e o que é excesso"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Antes de tirar qualquer item, pergunte o que não pode dar problema na obra"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você corta itens da proposta antes de perguntar o porquê?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Minha obra é simples, não precisa de tudo isso”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Então eu tiro algumas coisas”\nVocê cortou a obra sem saber o que ele quer dizer com simples\n\nNota 2: “Precisa sim, confia em mim”\nConfiança se ganha mostrando, não pedindo\n\nNota 5: “Posso fazer uma versão básica”\nCaminho possível, mas você ofereceu antes de entender\n\nNota 10: “O que é simples para você? Me fala o que não pode dar problema que eu mostro o que fica e o que sai”\nVocê entende a obra dele antes de mexer na proposta\n\nSimples, para o cliente, é o que funciona sem dor de cabeça\n\nQuando você pergunta, descobre o que é essencial e o que é excesso\n\nPara usar amanhã: Antes de tirar qualquer item, pergunte o que não pode dar problema na obra\n\nVocê corta itens da proposta antes de perguntar o porquê?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Minha obra é simples, não precisa de tudo isso”",
+   "Nota 0: Então eu tiro algumas coisas\n\nVocê cortou a obra sem saber o que ele quer dizer com simples",
+   "Nota 2: Precisa sim, confia em mim\n\nConfiança se ganha mostrando, não pedindo",
+   "Nota 5: Posso fazer uma versão básica\n\nCaminho possível, mas você ofereceu antes de entender",
+   "Nota 10: O que é simples para você? Me fala o que não pode dar problema que eu mostro o que fica e o que sai\n\nVocê entende a obra dele antes de mexer na proposta",
+   "Simples, para o cliente, é o que funciona sem dor de cabeça\n\nQuando você pergunta, descobre o que é essencial e o que é excesso",
+   "Antes de tirar qualquer item, pergunte o que não pode dar problema na obra",
+   "Você corta itens da proposta antes de perguntar o porquê?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-05",
+  "dow": "Ter",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 jeitos de comunicar o reajuste de preço sem perder o cliente",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 jeitos de comunicar o reajuste de preço",
+    "destaque": "sem perder o cliente"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Reajuste avisado é planejamento\n\nReajuste descoberto é susto",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Avise antes de valer",
+    "texto": "Quem sabe antes tem tempo de decidir com o preço antigo",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Dê uma data limite",
+    "texto": "O preço antigo até uma data vira motivo para fechar",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Explique o motivo em uma frase",
+    "texto": "Material, mão de obra ou frete: o cliente aceita melhor o que entende",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Avise primeiro quem está decidindo",
+    "texto": "Os orçamentos em aberto são os que mais ganham com o aviso",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Nunca peça desculpa pelo preço",
+    "texto": "Reajuste é custo, e quem se desculpa abre espaço para desconto",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Avise antes de valer",
+      "Avisar antes"
+     ],
+     [
+      "Dê uma data limite",
+      "Data limite"
+     ],
+     [
+      "Explique o motivo em uma frase",
+      "Motivo em uma frase"
+     ],
+     [
+      "Avise primeiro quem está decidindo",
+      "Orçamentos em aberto primeiro"
+     ],
+     [
+      "Nunca peça desculpa pelo preço",
+      "Sem pedir desculpa"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você avisa o reajuste antes ou o cliente descobre na proposta?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 jeitos de comunicar o reajuste de preço sem perder o cliente\n\nReajuste avisado é planejamento\nReajuste descoberto é susto\n\n1. Avise antes de valer\nQuem sabe antes tem tempo de decidir com o preço antigo\n\n2. Dê uma data limite\nO preço antigo até uma data vira motivo para fechar\n\n3. Explique o motivo em uma frase\nMaterial, mão de obra ou frete: o cliente aceita melhor o que entende\n\n4. Avise primeiro quem está decidindo\nOs orçamentos em aberto são os que mais ganham com o aviso\n\n5. Nunca peça desculpa pelo preço\nReajuste é custo, e quem se desculpa abre espaço para desconto\n\nSalve para consultar antes da próxima negociação\n\nVocê avisa o reajuste antes ou o cliente descobre na proposta?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 jeitos de comunicar o reajuste de preço sem perder o cliente",
+   "Reajuste avisado é planejamento\n\nReajuste descoberto é susto",
+   "1. Avise antes de valer\n\nQuem sabe antes tem tempo de decidir com o preço antigo",
+   "2. Dê uma data limite\n\nO preço antigo até uma data vira motivo para fechar",
+   "3. Explique o motivo em uma frase\n\nMaterial, mão de obra ou frete: o cliente aceita melhor o que entende",
+   "4. Avise primeiro quem está decidindo\n\nOs orçamentos em aberto são os que mais ganham com o aviso",
+   "5. Nunca peça desculpa pelo preço\n\nReajuste é custo, e quem se desculpa abre espaço para desconto",
+   "Avise antes de valer: Avisar antes\nDê uma data limite: Data limite\nExplique o motivo em uma frase: Motivo em uma frase\nAvise primeiro quem está decidindo: Orçamentos em aberto primeiro\nNunca peça desculpa pelo preço: Sem pedir desculpa",
+   "Você avisa o reajuste antes ou o cliente descobre na proposta?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-06",
+  "dow": "Qua",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Já tive problema com empresa do ramo”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Já tive problema com empresa do ramo”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Nós somos diferentes, pode confiar",
+    "comentario": "Todas as empresas que deram problema também disseram isso",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Que pena, isso acontece muito no setor",
+    "comentario": "Você confirmou o medo dele e não ofereceu nada",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Posso mandar umas fotos das nossas obras",
+    "comentario": "Ajuda, mas não responde ao que deu errado da outra vez",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "O que aconteceu? Me conta que eu mostro como a gente evita isso aqui",
+    "comentario": "Você usa o problema antigo como roteiro da sua proposta",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Cliente que já se queimou não quer promessa, quer prova\n\nO que deu errado da outra vez diz exatamente o que você precisa mostrar"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando o cliente contar um problema antigo, peça os detalhes e responda item por item"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Qual é o problema que o seu cliente mais conta das empresas anteriores?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Já tive problema com empresa do ramo”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Nós somos diferentes, pode confiar”\nTodas as empresas que deram problema também disseram isso\n\nNota 2: “Que pena, isso acontece muito no setor”\nVocê confirmou o medo dele e não ofereceu nada\n\nNota 5: “Posso mandar umas fotos das nossas obras”\nAjuda, mas não responde ao que deu errado da outra vez\n\nNota 10: “O que aconteceu? Me conta que eu mostro como a gente evita isso aqui”\nVocê usa o problema antigo como roteiro da sua proposta\n\nCliente que já se queimou não quer promessa, quer prova\n\nO que deu errado da outra vez diz exatamente o que você precisa mostrar\n\nPara usar amanhã: Quando o cliente contar um problema antigo, peça os detalhes e responda item por item\n\nQual é o problema que o seu cliente mais conta das empresas anteriores?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Já tive problema com empresa do ramo”",
+   "Nota 0: Nós somos diferentes, pode confiar\n\nTodas as empresas que deram problema também disseram isso",
+   "Nota 2: Que pena, isso acontece muito no setor\n\nVocê confirmou o medo dele e não ofereceu nada",
+   "Nota 5: Posso mandar umas fotos das nossas obras\n\nAjuda, mas não responde ao que deu errado da outra vez",
+   "Nota 10: O que aconteceu? Me conta que eu mostro como a gente evita isso aqui\n\nVocê usa o problema antigo como roteiro da sua proposta",
+   "Cliente que já se queimou não quer promessa, quer prova\n\nO que deu errado da outra vez diz exatamente o que você precisa mostrar",
+   "Quando o cliente contar um problema antigo, peça os detalhes e responda item por item",
+   "Qual é o problema que o seu cliente mais conta das empresas anteriores?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-07",
+  "dow": "Qui",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“O seu prazo é longo demais”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“O seu prazo é longo demais”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Consigo fazer mais rápido",
+    "comentario": "Prazo que você não cumpre vira o problema que ele vai contar depois",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "É o prazo de todo mundo",
+    "comentario": "Ele tem outra proposta dizendo que não é",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Vou ver se dá para encaixar antes",
+    "comentario": "Abre esperança sem compromisso, e a cobrança vem depois",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Para quando você precisa? Me fala a data que eu mostro o que dá para entregar até lá",
+    "comentario": "Você troca a briga pelo prazo por uma data concreta",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Prazo curto que não se cumpre custa mais que prazo honesto\n\nQuando você parte da data do cliente, a conversa vira planejamento"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Pergunte a data de que o cliente precisa antes de defender o seu prazo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você já perdeu venda por causa do prazo ou por prometer prazo?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “O seu prazo é longo demais”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Consigo fazer mais rápido”\nPrazo que você não cumpre vira o problema que ele vai contar depois\n\nNota 2: “É o prazo de todo mundo”\nEle tem outra proposta dizendo que não é\n\nNota 5: “Vou ver se dá para encaixar antes”\nAbre esperança sem compromisso, e a cobrança vem depois\n\nNota 10: “Para quando você precisa? Me fala a data que eu mostro o que dá para entregar até lá”\nVocê troca a briga pelo prazo por uma data concreta\n\nPrazo curto que não se cumpre custa mais que prazo honesto\n\nQuando você parte da data do cliente, a conversa vira planejamento\n\nPara usar amanhã: Pergunte a data de que o cliente precisa antes de defender o seu prazo\n\nVocê já perdeu venda por causa do prazo ou por prometer prazo?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “O seu prazo é longo demais”",
+   "Nota 0: Consigo fazer mais rápido\n\nPrazo que você não cumpre vira o problema que ele vai contar depois",
+   "Nota 2: É o prazo de todo mundo\n\nEle tem outra proposta dizendo que não é",
+   "Nota 5: Vou ver se dá para encaixar antes\n\nAbre esperança sem compromisso, e a cobrança vem depois",
+   "Nota 10: Para quando você precisa? Me fala a data que eu mostro o que dá para entregar até lá\n\nVocê troca a briga pelo prazo por uma data concreta",
+   "Prazo curto que não se cumpre custa mais que prazo honesto\n\nQuando você parte da data do cliente, a conversa vira planejamento",
+   "Pergunte a data de que o cliente precisa antes de defender o seu prazo",
+   "Você já perdeu venda por causa do prazo ou por prometer prazo?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-08",
+  "dow": "Sex",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 perguntas para fazer na primeira visita à obra antes de falar de preço",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 perguntas para fazer na primeira visita à obra",
+    "destaque": "antes de falar de preço"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Quem pergunta antes de orçar acerta a proposta\n\nQuem orça sem perguntar adivinha",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Para quando você precisa da obra pronta?",
+    "texto": "A urgência real e o prazo que você vai ter de cumprir",
+    "rotulo1": "PERGUNTE",
+    "rotulo2": "O QUE VOCÊ DESCOBRE",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Quem mais vai decidir com você?",
+    "texto": "Todas as pessoas que precisam aprovar a proposta",
+    "rotulo1": "PERGUNTE",
+    "rotulo2": "O QUE VOCÊ DESCOBRE",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Você já fez outros orçamentos?",
+    "texto": "Com quem você está sendo comparado",
+    "rotulo1": "PERGUNTE",
+    "rotulo2": "O QUE VOCÊ DESCOBRE",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "O que não pode dar errado nessa obra?",
+    "texto": "O que o cliente mais valoriza e o que mais teme",
+    "rotulo1": "PERGUNTE",
+    "rotulo2": "O QUE VOCÊ DESCOBRE",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Quanto você pensou em investir?",
+    "texto": "Se a proposta cabe no que ele imagina antes de você montar",
+    "rotulo1": "PERGUNTE",
+    "rotulo2": "O QUE VOCÊ DESCOBRE",
+    "aspas": true
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Para quando você precisa da obra pronta?",
+      "A urgência real"
+     ],
+     [
+      "Quem mais vai decidir com você?",
+      "Quem decide"
+     ],
+     [
+      "Você já fez outros orçamentos?",
+      "A concorrência"
+     ],
+     [
+      "O que não pode dar errado nessa obra?",
+      "O medo do cliente"
+     ],
+     [
+      "Quanto você pensou em investir?",
+      "A expectativa de valor"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Qual pergunta você nunca deixa de fazer na primeira visita?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 perguntas para fazer na primeira visita à obra antes de falar de preço\n\nQuem pergunta antes de orçar acerta a proposta\nQuem orça sem perguntar adivinha\n\n1. “Para quando você precisa da obra pronta?”\nA urgência real e o prazo que você vai ter de cumprir\n\n2. “Quem mais vai decidir com você?”\nTodas as pessoas que precisam aprovar a proposta\n\n3. “Você já fez outros orçamentos?”\nCom quem você está sendo comparado\n\n4. “O que não pode dar errado nessa obra?”\nO que o cliente mais valoriza e o que mais teme\n\n5. “Quanto você pensou em investir?”\nSe a proposta cabe no que ele imagina antes de você montar\n\nSalve para consultar antes da próxima negociação\n\nQual pergunta você nunca deixa de fazer na primeira visita?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 perguntas para fazer na primeira visita à obra antes de falar de preço",
+   "Quem pergunta antes de orçar acerta a proposta\n\nQuem orça sem perguntar adivinha",
+   "1. Para quando você precisa da obra pronta?\n\nA urgência real e o prazo que você vai ter de cumprir",
+   "2. Quem mais vai decidir com você?\n\nTodas as pessoas que precisam aprovar a proposta",
+   "3. Você já fez outros orçamentos?\n\nCom quem você está sendo comparado",
+   "4. O que não pode dar errado nessa obra?\n\nO que o cliente mais valoriza e o que mais teme",
+   "5. Quanto você pensou em investir?\n\nSe a proposta cabe no que ele imagina antes de você montar",
+   "Para quando você precisa da obra pronta?: A urgência real\nQuem mais vai decidir com você?: Quem decide\nVocê já fez outros orçamentos?: A concorrência\nO que não pode dar errado nessa obra?: O medo do cliente\nQuanto você pensou em investir?: A expectativa de valor",
+   "Qual pergunta você nunca deixa de fazer na primeira visita?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-09",
+  "dow": "Sáb",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Consegue começar segunda-feira?”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Consegue começar segunda-feira?”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Consigo, pode deixar",
+    "comentario": "Você mexeu na agenda de outra obra sem nenhum compromisso dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Segunda é impossível",
+    "comentario": "Fecha a porta e deixa a urgência dele para o concorrente",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Vou tentar encaixar",
+    "comentario": "Ele vai contar com isso, e você não prometeu nada",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Consigo reservar a segunda-feira se a entrada cair até sexta",
+    "comentario": "A urgência dele vira compromisso dos dois lados",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Agenda é o que você tem de mais caro\n\nQuem quer começar logo também consegue decidir logo"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Toda data reservada na agenda pede uma entrada para segurar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantas vezes você mexeu na agenda para quem nem tinha assinado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Consegue começar segunda-feira?”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Consigo, pode deixar”\nVocê mexeu na agenda de outra obra sem nenhum compromisso dele\n\nNota 2: “Segunda é impossível”\nFecha a porta e deixa a urgência dele para o concorrente\n\nNota 5: “Vou tentar encaixar”\nEle vai contar com isso, e você não prometeu nada\n\nNota 10: “Consigo reservar a segunda-feira se a entrada cair até sexta”\nA urgência dele vira compromisso dos dois lados\n\nAgenda é o que você tem de mais caro\n\nQuem quer começar logo também consegue decidir logo\n\nPara usar amanhã: Toda data reservada na agenda pede uma entrada para segurar\n\nQuantas vezes você mexeu na agenda para quem nem tinha assinado?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Consegue começar segunda-feira?”",
+   "Nota 0: Consigo, pode deixar\n\nVocê mexeu na agenda de outra obra sem nenhum compromisso dele",
+   "Nota 2: Segunda é impossível\n\nFecha a porta e deixa a urgência dele para o concorrente",
+   "Nota 5: Vou tentar encaixar\n\nEle vai contar com isso, e você não prometeu nada",
+   "Nota 10: Consigo reservar a segunda-feira se a entrada cair até sexta\n\nA urgência dele vira compromisso dos dois lados",
+   "Agenda é o que você tem de mais caro\n\nQuem quer começar logo também consegue decidir logo",
+   "Toda data reservada na agenda pede uma entrada para segurar",
+   "Quantas vezes você mexeu na agenda para quem nem tinha assinado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-10",
+  "dow": "Dom",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Me manda umas fotos de obras que vocês fizeram”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Me manda umas fotos de obras que vocês fizeram”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Claro, já mando",
+    "comentario": "Um monte de fotos soltas no WhatsApp não conta nenhuma história",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Tem tudo no nosso Instagram",
+    "comentario": "Você mandou o cliente procurar sozinho",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Mando as mais bonitas",
+    "comentario": "Bonita não é parecida: ele quer ver uma obra como a dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Mando três obras parecidas com a sua, com o antes, o depois e o prazo de cada uma",
+    "comentario": "Prova que conversa com a obra dele",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Foto solta é vitrine\n\nObra parecida, com antes, depois e prazo, é prova"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Monte hoje uma pasta com três obras de cada tipo que você mais vende"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você tem fotos de antes e depois das suas obras organizadas?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Me manda umas fotos de obras que vocês fizeram”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Claro, já mando”\nUm monte de fotos soltas no WhatsApp não conta nenhuma história\n\nNota 2: “Tem tudo no nosso Instagram”\nVocê mandou o cliente procurar sozinho\n\nNota 5: “Mando as mais bonitas”\nBonita não é parecida: ele quer ver uma obra como a dele\n\nNota 10: “Mando três obras parecidas com a sua, com o antes, o depois e o prazo de cada uma”\nProva que conversa com a obra dele\n\nFoto solta é vitrine\n\nObra parecida, com antes, depois e prazo, é prova\n\nPara usar amanhã: Monte hoje uma pasta com três obras de cada tipo que você mais vende\n\nVocê tem fotos de antes e depois das suas obras organizadas?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Me manda umas fotos de obras que vocês fizeram”",
+   "Nota 0: Claro, já mando\n\nUm monte de fotos soltas no WhatsApp não conta nenhuma história",
+   "Nota 2: Tem tudo no nosso Instagram\n\nVocê mandou o cliente procurar sozinho",
+   "Nota 5: Mando as mais bonitas\n\nBonita não é parecida: ele quer ver uma obra como a dele",
+   "Nota 10: Mando três obras parecidas com a sua, com o antes, o depois e o prazo de cada uma\n\nProva que conversa com a obra dele",
+   "Foto solta é vitrine\n\nObra parecida, com antes, depois e prazo, é prova",
+   "Monte hoje uma pasta com três obras de cada tipo que você mais vende",
+   "Você tem fotos de antes e depois das suas obras organizadas?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-11",
+  "dow": "Seg",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Vou fazer em etapas, começa só pela sala”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Vou fazer em etapas, começa só pela sala”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Sem problema, orço só a sala",
+    "comentario": "Você perdeu a visão da obra inteira e talvez as próximas etapas",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Só faço se for tudo junto",
+    "comentario": "Rígido, e ele chama outro para começar",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Faço a sala e depois a gente vê",
+    "comentario": "Sem plano, a próxima etapa vai para quem aparecer",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Começo pela sala e já deixo combinados o planejamento e o valor das próximas etapas",
+    "comentario": "Você ganha a primeira etapa e o caminho das outras",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Obra em etapas é venda em etapas\n\nQuem planeja a obra toda com o cliente fica com as próximas"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando o cliente quiser fazer por partes, entregue o plano das partes seguintes"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantas segundas etapas você já perdeu para outra empresa?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Vou fazer em etapas, começa só pela sala”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Sem problema, orço só a sala”\nVocê perdeu a visão da obra inteira e talvez as próximas etapas\n\nNota 2: “Só faço se for tudo junto”\nRígido, e ele chama outro para começar\n\nNota 5: “Faço a sala e depois a gente vê”\nSem plano, a próxima etapa vai para quem aparecer\n\nNota 10: “Começo pela sala e já deixo combinados o planejamento e o valor das próximas etapas”\nVocê ganha a primeira etapa e o caminho das outras\n\nObra em etapas é venda em etapas\n\nQuem planeja a obra toda com o cliente fica com as próximas\n\nPara usar amanhã: Quando o cliente quiser fazer por partes, entregue o plano das partes seguintes\n\nQuantas segundas etapas você já perdeu para outra empresa?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Vou fazer em etapas, começa só pela sala”",
+   "Nota 0: Sem problema, orço só a sala\n\nVocê perdeu a visão da obra inteira e talvez as próximas etapas",
+   "Nota 2: Só faço se for tudo junto\n\nRígido, e ele chama outro para começar",
+   "Nota 5: Faço a sala e depois a gente vê\n\nSem plano, a próxima etapa vai para quem aparecer",
+   "Nota 10: Começo pela sala e já deixo combinados o planejamento e o valor das próximas etapas\n\nVocê ganha a primeira etapa e o caminho das outras",
+   "Obra em etapas é venda em etapas\n\nQuem planeja a obra toda com o cliente fica com as próximas",
+   "Quando o cliente quiser fazer por partes, entregue o plano das partes seguintes",
+   "Quantas segundas etapas você já perdeu para outra empresa?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-12",
+  "dow": "Ter",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 coisas que o cliente precisa ouvir antes de ouvir o preço",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 coisas que o cliente precisa ouvir",
+    "destaque": "antes de ouvir o preço"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Preço dito cedo demais vira o único assunto da conversa",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Que você entendeu a obra dele",
+    "texto": "Repita o que ele pediu com as palavras dele",
+    "rotulo1": "MOSTRE",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "O que está incluso",
+    "texto": "Ele precisa saber o que compra antes de saber quanto custa",
+    "rotulo1": "MOSTRE",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Como a obra vai acontecer",
+    "texto": "Etapas e prazo tiram o medo do transtorno",
+    "rotulo1": "MOSTRE",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Uma obra parecida que deu certo",
+    "texto": "É a prova de que você já fez antes",
+    "rotulo1": "MOSTRE",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "A garantia",
+    "texto": "O que acontece se algo der errado depois",
+    "rotulo1": "MOSTRE",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Que você entendeu a obra dele",
+      "Entendi a sua obra"
+     ],
+     [
+      "O que está incluso",
+      "O que está incluso"
+     ],
+     [
+      "Como a obra vai acontecer",
+      "Como a obra acontece"
+     ],
+     [
+      "Uma obra parecida que deu certo",
+      "Obra parecida"
+     ],
+     [
+      "A garantia",
+      "A garantia"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "O seu cliente ouve o preço antes ou depois de entender a obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 coisas que o cliente precisa ouvir antes de ouvir o preço\n\nPreço dito cedo demais vira o único assunto da conversa\n\n1. Que você entendeu a obra dele\nRepita o que ele pediu com as palavras dele\n\n2. O que está incluso\nEle precisa saber o que compra antes de saber quanto custa\n\n3. Como a obra vai acontecer\nEtapas e prazo tiram o medo do transtorno\n\n4. Uma obra parecida que deu certo\nÉ a prova de que você já fez antes\n\n5. A garantia\nO que acontece se algo der errado depois\n\nSalve para consultar antes da próxima negociação\n\nO seu cliente ouve o preço antes ou depois de entender a obra?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 coisas que o cliente precisa ouvir antes de ouvir o preço",
+   "Preço dito cedo demais vira o único assunto da conversa",
+   "1. Que você entendeu a obra dele\n\nRepita o que ele pediu com as palavras dele",
+   "2. O que está incluso\n\nEle precisa saber o que compra antes de saber quanto custa",
+   "3. Como a obra vai acontecer\n\nEtapas e prazo tiram o medo do transtorno",
+   "4. Uma obra parecida que deu certo\n\nÉ a prova de que você já fez antes",
+   "5. A garantia\n\nO que acontece se algo der errado depois",
+   "Que você entendeu a obra dele: Entendi a sua obra\nO que está incluso: O que está incluso\nComo a obra vai acontecer: Como a obra acontece\nUma obra parecida que deu certo: Obra parecida\nA garantia: A garantia",
+   "O seu cliente ouve o preço antes ou depois de entender a obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-13",
+  "dow": "Qua",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Me dá um desconto que eu indico você para todo mundo”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Me dá um desconto que eu indico você para todo mundo”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Fechado, conto com as indicações",
+    "comentario": "Você pagou adiantado por indicações que talvez nunca cheguem",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Indicação não paga as contas",
+    "comentario": "Pode ser verdade, mas ofende quem quer ajudar",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Dou um pouco, pela parceria",
+    "comentario": "Desconto por promessa vira o novo preço",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Desconto agora não, mas cada indicação que fechar vira um benefício para você",
+    "comentario": "Você paga pela indicação que acontece, não pela promessa",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Promessa de indicação não tem valor até virar contrato\n\nBenefício por indicação fechada recompensa o resultado"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Tenha uma regra clara de benefício por indicação fechada"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantas indicações prometidas viraram obra para você?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Me dá um desconto que eu indico você para todo mundo”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Fechado, conto com as indicações”\nVocê pagou adiantado por indicações que talvez nunca cheguem\n\nNota 2: “Indicação não paga as contas”\nPode ser verdade, mas ofende quem quer ajudar\n\nNota 5: “Dou um pouco, pela parceria”\nDesconto por promessa vira o novo preço\n\nNota 10: “Desconto agora não, mas cada indicação que fechar vira um benefício para você”\nVocê paga pela indicação que acontece, não pela promessa\n\nPromessa de indicação não tem valor até virar contrato\n\nBenefício por indicação fechada recompensa o resultado\n\nPara usar amanhã: Tenha uma regra clara de benefício por indicação fechada\n\nQuantas indicações prometidas viraram obra para você?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Me dá um desconto que eu indico você para todo mundo”",
+   "Nota 0: Fechado, conto com as indicações\n\nVocê pagou adiantado por indicações que talvez nunca cheguem",
+   "Nota 2: Indicação não paga as contas\n\nPode ser verdade, mas ofende quem quer ajudar",
+   "Nota 5: Dou um pouco, pela parceria\n\nDesconto por promessa vira o novo preço",
+   "Nota 10: Desconto agora não, mas cada indicação que fechar vira um benefício para você\n\nVocê paga pela indicação que acontece, não pela promessa",
+   "Promessa de indicação não tem valor até virar contrato\n\nBenefício por indicação fechada recompensa o resultado",
+   "Tenha uma regra clara de benefício por indicação fechada",
+   "Quantas indicações prometidas viraram obra para você?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-14",
+  "dow": "Qui",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Não confio em pagar adiantado”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Não confio em pagar adiantado”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Então começo sem entrada",
+    "comentario": "Você assumiu todo o risco para resolver a desconfiança dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Sem entrada eu não trabalho",
+    "comentario": "Regra certa, dita do jeito que aumenta a desconfiança",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Pode confiar, somos sérios",
+    "comentario": "Pedir confiança não gera confiança",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Entendo. A entrada fica no contrato, com o que ela paga e a data de cada etapa",
+    "comentario": "Você troca a desconfiança por clareza no papel",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Desconfiança com pagamento é medo de pagar e não receber\n\nQuando a entrada tem destino e data por escrito, o medo diminui"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Mostre no contrato o que a entrada paga e quando cada etapa acontece"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Os seus clientes sabem o que a entrada paga?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Não confio em pagar adiantado”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Então começo sem entrada”\nVocê assumiu todo o risco para resolver a desconfiança dele\n\nNota 2: “Sem entrada eu não trabalho”\nRegra certa, dita do jeito que aumenta a desconfiança\n\nNota 5: “Pode confiar, somos sérios”\nPedir confiança não gera confiança\n\nNota 10: “Entendo. A entrada fica no contrato, com o que ela paga e a data de cada etapa”\nVocê troca a desconfiança por clareza no papel\n\nDesconfiança com pagamento é medo de pagar e não receber\n\nQuando a entrada tem destino e data por escrito, o medo diminui\n\nPara usar amanhã: Mostre no contrato o que a entrada paga e quando cada etapa acontece\n\nOs seus clientes sabem o que a entrada paga?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Não confio em pagar adiantado”",
+   "Nota 0: Então começo sem entrada\n\nVocê assumiu todo o risco para resolver a desconfiança dele",
+   "Nota 2: Sem entrada eu não trabalho\n\nRegra certa, dita do jeito que aumenta a desconfiança",
+   "Nota 5: Pode confiar, somos sérios\n\nPedir confiança não gera confiança",
+   "Nota 10: Entendo. A entrada fica no contrato, com o que ela paga e a data de cada etapa\n\nVocê troca a desconfiança por clareza no papel",
+   "Desconfiança com pagamento é medo de pagar e não receber\n\nQuando a entrada tem destino e data por escrito, o medo diminui",
+   "Mostre no contrato o que a entrada paga e quando cada etapa acontece",
+   "Os seus clientes sabem o que a entrada paga?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-15",
+  "dow": "Sex",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 mensagens para retomar um orçamento parado sem parecer cobrança",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 mensagens para retomar um orçamento parado",
+    "destaque": "sem parecer cobrança"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Mensagem de retomada precisa trazer algo novo\n\n“Conseguiu ver?” não traz nada",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "A validade está vencendo",
+    "texto": "“O valor da sua proposta vale até sexta. Quer que eu segure para você?”",
+    "rotulo1": "QUANDO",
+    "rotulo2": "MANDE",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Ele ficou com uma dúvida",
+    "texto": "“Pensei na sua dúvida sobre o prazo e achei uma solução. Posso explicar?”",
+    "rotulo1": "QUANDO",
+    "rotulo2": "MANDE",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Você terminou uma obra parecida",
+    "texto": "“Terminei uma obra parecida com a sua. Quer ver como ficou?”",
+    "rotulo1": "QUANDO",
+    "rotulo2": "MANDE",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Abriu uma data na agenda",
+    "texto": "“Abriu uma data no fim do mês. Quer reservar para a sua obra?”",
+    "rotulo1": "QUANDO",
+    "rotulo2": "MANDE",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Ele sumiu de vez",
+    "texto": "“Você ainda pensa em fazer a obra ou posso encerrar a sua proposta?”",
+    "rotulo1": "QUANDO",
+    "rotulo2": "MANDE",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "A validade está vencendo",
+      "Segurar o valor até sexta"
+     ],
+     [
+      "Ele ficou com uma dúvida",
+      "Levar a solução da dúvida"
+     ],
+     [
+      "Você terminou uma obra parecida",
+      "Mostrar a obra pronta"
+     ],
+     [
+      "Abriu uma data na agenda",
+      "Oferecer a data livre"
+     ],
+     [
+      "Ele sumiu de vez",
+      "Perguntar se pode encerrar"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Qual mensagem você manda hoje para orçamento parado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 mensagens para retomar um orçamento parado sem parecer cobrança\n\nMensagem de retomada precisa trazer algo novo\n“Conseguiu ver?” não traz nada\n\n1. A validade está vencendo\n“O valor da sua proposta vale até sexta. Quer que eu segure para você?”\n\n2. Ele ficou com uma dúvida\n“Pensei na sua dúvida sobre o prazo e achei uma solução. Posso explicar?”\n\n3. Você terminou uma obra parecida\n“Terminei uma obra parecida com a sua. Quer ver como ficou?”\n\n4. Abriu uma data na agenda\n“Abriu uma data no fim do mês. Quer reservar para a sua obra?”\n\n5. Ele sumiu de vez\n“Você ainda pensa em fazer a obra ou posso encerrar a sua proposta?”\n\nSalve para consultar antes da próxima negociação\n\nQual mensagem você manda hoje para orçamento parado?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 mensagens para retomar um orçamento parado sem parecer cobrança",
+   "Mensagem de retomada precisa trazer algo novo\n\n“Conseguiu ver?” não traz nada",
+   "1. A validade está vencendo\n\n“O valor da sua proposta vale até sexta. Quer que eu segure para você?”",
+   "2. Ele ficou com uma dúvida\n\n“Pensei na sua dúvida sobre o prazo e achei uma solução. Posso explicar?”",
+   "3. Você terminou uma obra parecida\n\n“Terminei uma obra parecida com a sua. Quer ver como ficou?”",
+   "4. Abriu uma data na agenda\n\n“Abriu uma data no fim do mês. Quer reservar para a sua obra?”",
+   "5. Ele sumiu de vez\n\n“Você ainda pensa em fazer a obra ou posso encerrar a sua proposta?”",
+   "A validade está vencendo: Segurar o valor até sexta\nEle ficou com uma dúvida: Levar a solução da dúvida\nVocê terminou uma obra parecida: Mostrar a obra pronta\nAbriu uma data na agenda: Oferecer a data livre\nEle sumiu de vez: Perguntar se pode encerrar",
+   "Qual mensagem você manda hoje para orçamento parado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-16",
+  "dow": "Sáb",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“O pedreiro disse que não precisa disso”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“O pedreiro disse que não precisa disso”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Então pode tirar",
+    "comentario": "Você deixou outra pessoa decidir a sua proposta",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Pedreiro não entende disso",
+    "comentario": "Você comprou briga com alguém em quem o cliente confia",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Precisa sim, é o certo",
+    "comentario": "Afirmação contra afirmação, e o cliente fica no meio",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Posso conversar com ele? Explico o motivo e a gente decide junto o que fica",
+    "comentario": "Você traz quem influencia para dentro da venda",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Quem influencia o cliente também precisa ser convencido\n\nConversar com o pedreiro transforma um opositor em aliado"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando alguém da obra discordar, peça para conversar com essa pessoa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quem mais muda a sua proposta: o pedreiro, o mestre de obras ou o engenheiro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “O pedreiro disse que não precisa disso”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Então pode tirar”\nVocê deixou outra pessoa decidir a sua proposta\n\nNota 2: “Pedreiro não entende disso”\nVocê comprou briga com alguém em quem o cliente confia\n\nNota 5: “Precisa sim, é o certo”\nAfirmação contra afirmação, e o cliente fica no meio\n\nNota 10: “Posso conversar com ele? Explico o motivo e a gente decide junto o que fica”\nVocê traz quem influencia para dentro da venda\n\nQuem influencia o cliente também precisa ser convencido\n\nConversar com o pedreiro transforma um opositor em aliado\n\nPara usar amanhã: Quando alguém da obra discordar, peça para conversar com essa pessoa\n\nQuem mais muda a sua proposta: o pedreiro, o mestre de obras ou o engenheiro?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “O pedreiro disse que não precisa disso”",
+   "Nota 0: Então pode tirar\n\nVocê deixou outra pessoa decidir a sua proposta",
+   "Nota 2: Pedreiro não entende disso\n\nVocê comprou briga com alguém em quem o cliente confia",
+   "Nota 5: Precisa sim, é o certo\n\nAfirmação contra afirmação, e o cliente fica no meio",
+   "Nota 10: Posso conversar com ele? Explico o motivo e a gente decide junto o que fica\n\nVocê traz quem influencia para dentro da venda",
+   "Quem influencia o cliente também precisa ser convencido\n\nConversar com o pedreiro transforma um opositor em aliado",
+   "Quando alguém da obra discordar, peça para conversar com essa pessoa",
+   "Quem mais muda a sua proposta: o pedreiro, o mestre de obras ou o engenheiro?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-17",
+  "dow": "Dom",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Esse valor é só do material?”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Esse valor é só do material?”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Não, é tudo",
+    "comentario": "Resposta curta que não mostra nada do que está incluso",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Está tudo na proposta",
+    "comentario": "Você mandou o cliente ler sozinho o que deveria ter explicado",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "É material e mão de obra",
+    "comentario": "Melhor, mas ainda sem mostrar o que isso significa na obra dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "É a obra pronta: material, instalação, limpeza e garantia. Quer que eu mostre item por item?",
+    "comentario": "O cliente entende que está comprando um resultado, não peças",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Pergunta sobre o que está incluso é pedido de explicação\n\nQuem explica o valor não precisa defender o preço"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Responda o que está incluso como obra pronta, não como lista de peças"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Os seus clientes entendem tudo que está no seu preço?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Esse valor é só do material?”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Não, é tudo”\nResposta curta que não mostra nada do que está incluso\n\nNota 2: “Está tudo na proposta”\nVocê mandou o cliente ler sozinho o que deveria ter explicado\n\nNota 5: “É material e mão de obra”\nMelhor, mas ainda sem mostrar o que isso significa na obra dele\n\nNota 10: “É a obra pronta: material, instalação, limpeza e garantia. Quer que eu mostre item por item?”\nO cliente entende que está comprando um resultado, não peças\n\nPergunta sobre o que está incluso é pedido de explicação\n\nQuem explica o valor não precisa defender o preço\n\nPara usar amanhã: Responda o que está incluso como obra pronta, não como lista de peças\n\nOs seus clientes entendem tudo que está no seu preço?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Esse valor é só do material?”",
+   "Nota 0: Não, é tudo\n\nResposta curta que não mostra nada do que está incluso",
+   "Nota 2: Está tudo na proposta\n\nVocê mandou o cliente ler sozinho o que deveria ter explicado",
+   "Nota 5: É material e mão de obra\n\nMelhor, mas ainda sem mostrar o que isso significa na obra dele",
+   "Nota 10: É a obra pronta: material, instalação, limpeza e garantia. Quer que eu mostre item por item?\n\nO cliente entende que está comprando um resultado, não peças",
+   "Pergunta sobre o que está incluso é pedido de explicação\n\nQuem explica o valor não precisa defender o preço",
+   "Responda o que está incluso como obra pronta, não como lista de peças",
+   "Os seus clientes entendem tudo que está no seu preço?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-18",
+  "dow": "Seg",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Vou esperar a obra do vizinho terminar para ver como fica”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Vou esperar a obra do vizinho terminar para ver como fica”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Tranquilo, me chama depois",
+    "comentario": "Você deixou a decisão na mão do fornecedor do vizinho",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Não precisa, a nossa é melhor",
+    "comentario": "Comparação que você não consegue provar",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Pode ser, qualquer coisa me chama",
+    "comentario": "Educado, mas sem data você some da cabeça dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Boa ideia. Que tal visitar uma obra nossa que já terminou, ainda esta semana?",
+    "comentario": "Você oferece a prova antes que a do vizinho fique pronta",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Cliente que quer ver obra pronta está pedindo prova\n\nQuem mostra primeiro sai na frente"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Tenha uma obra entregue que o cliente possa visitar ou ver em vídeo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você já levou um cliente para ver uma obra pronta?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Vou esperar a obra do vizinho terminar para ver como fica”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Tranquilo, me chama depois”\nVocê deixou a decisão na mão do fornecedor do vizinho\n\nNota 2: “Não precisa, a nossa é melhor”\nComparação que você não consegue provar\n\nNota 5: “Pode ser, qualquer coisa me chama”\nEducado, mas sem data você some da cabeça dele\n\nNota 10: “Boa ideia. Que tal visitar uma obra nossa que já terminou, ainda esta semana?”\nVocê oferece a prova antes que a do vizinho fique pronta\n\nCliente que quer ver obra pronta está pedindo prova\n\nQuem mostra primeiro sai na frente\n\nPara usar amanhã: Tenha uma obra entregue que o cliente possa visitar ou ver em vídeo\n\nVocê já levou um cliente para ver uma obra pronta?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Vou esperar a obra do vizinho terminar para ver como fica”",
+   "Nota 0: Tranquilo, me chama depois\n\nVocê deixou a decisão na mão do fornecedor do vizinho",
+   "Nota 2: Não precisa, a nossa é melhor\n\nComparação que você não consegue provar",
+   "Nota 5: Pode ser, qualquer coisa me chama\n\nEducado, mas sem data você some da cabeça dele",
+   "Nota 10: Boa ideia. Que tal visitar uma obra nossa que já terminou, ainda esta semana?\n\nVocê oferece a prova antes que a do vizinho fique pronta",
+   "Cliente que quer ver obra pronta está pedindo prova\n\nQuem mostra primeiro sai na frente",
+   "Tenha uma obra entregue que o cliente possa visitar ou ver em vídeo",
+   "Você já levou um cliente para ver uma obra pronta?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-19",
+  "dow": "Ter",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 sinais de que o cliente vai fechar e o que fazer em cada um",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 sinais de que o cliente vai fechar",
+    "destaque": "e o que fazer em cada um"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Quem percebe o sinal fecha na hora certa\n\nQuem não percebe continua explicando",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Pergunta sobre a data de início",
+    "texto": "Ofereça reservar a data com a assinatura",
+    "rotulo1": "O SINAL",
+    "rotulo2": "O QUE FAZER",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Pergunta como é o pagamento",
+    "texto": "Mostre as condições e pergunte qual ele prefere",
+    "rotulo1": "O SINAL",
+    "rotulo2": "O QUE FAZER",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Traz outra pessoa para a conversa",
+    "texto": "Explique de novo para quem chegou, sem pressa",
+    "rotulo1": "O SINAL",
+    "rotulo2": "O QUE FAZER",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Pede um detalhe pequeno",
+    "texto": "Resolva o detalhe e pergunte se pode mandar o contrato",
+    "rotulo1": "O SINAL",
+    "rotulo2": "O QUE FAZER",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Para de comparar preço",
+    "texto": "Pare de vender e comece a combinar a obra",
+    "rotulo1": "O SINAL",
+    "rotulo2": "O QUE FAZER",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Pergunta sobre a data de início",
+      "Reservar a data"
+     ],
+     [
+      "Pergunta como é o pagamento",
+      "Perguntar a forma preferida"
+     ],
+     [
+      "Traz outra pessoa para a conversa",
+      "Explicar para quem chegou"
+     ],
+     [
+      "Pede um detalhe pequeno",
+      "Resolver e mandar o contrato"
+     ],
+     [
+      "Para de comparar preço",
+      "Combinar a obra"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Qual sinal o seu cliente dá antes de fechar?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 sinais de que o cliente vai fechar e o que fazer em cada um\n\nQuem percebe o sinal fecha na hora certa\nQuem não percebe continua explicando\n\n1. Pergunta sobre a data de início\nOfereça reservar a data com a assinatura\n\n2. Pergunta como é o pagamento\nMostre as condições e pergunte qual ele prefere\n\n3. Traz outra pessoa para a conversa\nExplique de novo para quem chegou, sem pressa\n\n4. Pede um detalhe pequeno\nResolva o detalhe e pergunte se pode mandar o contrato\n\n5. Para de comparar preço\nPare de vender e comece a combinar a obra\n\nSalve para consultar antes da próxima negociação\n\nQual sinal o seu cliente dá antes de fechar?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 sinais de que o cliente vai fechar e o que fazer em cada um",
+   "Quem percebe o sinal fecha na hora certa\n\nQuem não percebe continua explicando",
+   "1. Pergunta sobre a data de início\n\nOfereça reservar a data com a assinatura",
+   "2. Pergunta como é o pagamento\n\nMostre as condições e pergunte qual ele prefere",
+   "3. Traz outra pessoa para a conversa\n\nExplique de novo para quem chegou, sem pressa",
+   "4. Pede um detalhe pequeno\n\nResolva o detalhe e pergunte se pode mandar o contrato",
+   "5. Para de comparar preço\n\nPare de vender e comece a combinar a obra",
+   "Pergunta sobre a data de início: Reservar a data\nPergunta como é o pagamento: Perguntar a forma preferida\nTraz outra pessoa para a conversa: Explicar para quem chegou\nPede um detalhe pequeno: Resolver e mandar o contrato\nPara de comparar preço: Combinar a obra",
+   "Qual sinal o seu cliente dá antes de fechar?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-20",
+  "dow": "Qua",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Sem nota fica mais barato?”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Sem nota fica mais barato?”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Fica sim, faço sem nota",
+    "comentario": "Você abriu mão da garantia e da segurança dos dois lados",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Isso é crime, não faço",
+    "comentario": "Correto, mas o tom constrange quem só perguntou",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Com nota é o preço normal",
+    "comentario": "Certo, mas perde a chance de mostrar o que a nota protege",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Com nota, a sua obra tem garantia e contrato. É isso que protege você se algo der errado",
+    "comentario": "A nota deixa de ser custo e vira proteção para o cliente",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Nota fiscal não é custo extra\n\nÉ o que garante a obra, o contrato e o direito de reclamar"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Explique o que a nota protege antes de falar do preço com nota"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Algum cliente já pediu para você fazer sem nota?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Sem nota fica mais barato?”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Fica sim, faço sem nota”\nVocê abriu mão da garantia e da segurança dos dois lados\n\nNota 2: “Isso é crime, não faço”\nCorreto, mas o tom constrange quem só perguntou\n\nNota 5: “Com nota é o preço normal”\nCerto, mas perde a chance de mostrar o que a nota protege\n\nNota 10: “Com nota, a sua obra tem garantia e contrato. É isso que protege você se algo der errado”\nA nota deixa de ser custo e vira proteção para o cliente\n\nNota fiscal não é custo extra\n\nÉ o que garante a obra, o contrato e o direito de reclamar\n\nPara usar amanhã: Explique o que a nota protege antes de falar do preço com nota\n\nAlgum cliente já pediu para você fazer sem nota?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Sem nota fica mais barato?”",
+   "Nota 0: Fica sim, faço sem nota\n\nVocê abriu mão da garantia e da segurança dos dois lados",
+   "Nota 2: Isso é crime, não faço\n\nCorreto, mas o tom constrange quem só perguntou",
+   "Nota 5: Com nota é o preço normal\n\nCerto, mas perde a chance de mostrar o que a nota protege",
+   "Nota 10: Com nota, a sua obra tem garantia e contrato. É isso que protege você se algo der errado\n\nA nota deixa de ser custo e vira proteção para o cliente",
+   "Nota fiscal não é custo extra\n\nÉ o que garante a obra, o contrato e o direito de reclamar",
+   "Explique o que a nota protege antes de falar do preço com nota",
+   "Algum cliente já pediu para você fazer sem nota?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-21",
+  "dow": "Qui",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Não quero sujeira na minha casa”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Não quero sujeira na minha casa”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Obra é assim mesmo, suja",
+    "comentario": "Você confirmou o medo dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Fica tranquilo, a gente é caprichoso",
+    "comentario": "Promessa genérica que todo mundo faz",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "A gente limpa no fim da obra",
+    "comentario": "Ajuda, mas ele vai conviver com a sujeira até lá",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "A gente protege o piso e os móveis e limpa ao fim de cada dia. Quer ver como fica?",
+    "comentario": "Você mostra o processo, não só a promessa",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Medo de sujeira é medo de transtorno\n\nProcesso mostrado vale mais que promessa dita"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Mostre fotos de como a sua equipe protege a casa durante a obra"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Os seus clientes perguntam sobre sujeira antes de fechar?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Não quero sujeira na minha casa”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Obra é assim mesmo, suja”\nVocê confirmou o medo dele\n\nNota 2: “Fica tranquilo, a gente é caprichoso”\nPromessa genérica que todo mundo faz\n\nNota 5: “A gente limpa no fim da obra”\nAjuda, mas ele vai conviver com a sujeira até lá\n\nNota 10: “A gente protege o piso e os móveis e limpa ao fim de cada dia. Quer ver como fica?”\nVocê mostra o processo, não só a promessa\n\nMedo de sujeira é medo de transtorno\n\nProcesso mostrado vale mais que promessa dita\n\nPara usar amanhã: Mostre fotos de como a sua equipe protege a casa durante a obra\n\nOs seus clientes perguntam sobre sujeira antes de fechar?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Não quero sujeira na minha casa”",
+   "Nota 0: Obra é assim mesmo, suja\n\nVocê confirmou o medo dele",
+   "Nota 2: Fica tranquilo, a gente é caprichoso\n\nPromessa genérica que todo mundo faz",
+   "Nota 5: A gente limpa no fim da obra\n\nAjuda, mas ele vai conviver com a sujeira até lá",
+   "Nota 10: A gente protege o piso e os móveis e limpa ao fim de cada dia. Quer ver como fica?\n\nVocê mostra o processo, não só a promessa",
+   "Medo de sujeira é medo de transtorno\n\nProcesso mostrado vale mais que promessa dita",
+   "Mostre fotos de como a sua equipe protege a casa durante a obra",
+   "Os seus clientes perguntam sobre sujeira antes de fechar?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-22",
+  "dow": "Sex",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 erros na hora de mandar a proposta pelo WhatsApp",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 erros na hora de mandar a proposta",
+    "destaque": "pelo WhatsApp"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Proposta mandada sem conversa vira só um número\n\nO cliente compara número com número",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Mandar só o PDF",
+    "texto": "Mande junto uma mensagem com o que a proposta resolve",
+    "rotulo1": "O ERRO",
+    "rotulo2": "FAÇA ASSIM",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Mandar e sumir",
+    "texto": "Combine na mesma mensagem quando vocês voltam a conversar",
+    "rotulo1": "O ERRO",
+    "rotulo2": "FAÇA ASSIM",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Escrever um texto enorme",
+    "texto": "Três linhas: o que está incluso, o prazo e o próximo passo",
+    "rotulo1": "O ERRO",
+    "rotulo2": "FAÇA ASSIM",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Mandar na hora errada",
+    "texto": "Mande quando o cliente pode ler com calma",
+    "rotulo1": "O ERRO",
+    "rotulo2": "FAÇA ASSIM",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Começar pelo preço",
+    "texto": "Comece pela obra dele e deixe o valor para o fim",
+    "rotulo1": "O ERRO",
+    "rotulo2": "FAÇA ASSIM",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Mandar só o PDF",
+      "Mensagem junto"
+     ],
+     [
+      "Mandar e sumir",
+      "Retorno combinado"
+     ],
+     [
+      "Escrever um texto enorme",
+      "Três linhas"
+     ],
+     [
+      "Mandar na hora errada",
+      "Horário certo"
+     ],
+     [
+      "Começar pelo preço",
+      "Obra antes do preço"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Como você manda a proposta hoje?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 erros na hora de mandar a proposta pelo WhatsApp\n\nProposta mandada sem conversa vira só um número\nO cliente compara número com número\n\n1. Mandar só o PDF\nMande junto uma mensagem com o que a proposta resolve\n\n2. Mandar e sumir\nCombine na mesma mensagem quando vocês voltam a conversar\n\n3. Escrever um texto enorme\nTrês linhas: o que está incluso, o prazo e o próximo passo\n\n4. Mandar na hora errada\nMande quando o cliente pode ler com calma\n\n5. Começar pelo preço\nComece pela obra dele e deixe o valor para o fim\n\nSalve para consultar antes da próxima negociação\n\nComo você manda a proposta hoje?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 erros na hora de mandar a proposta pelo WhatsApp",
+   "Proposta mandada sem conversa vira só um número\n\nO cliente compara número com número",
+   "1. Mandar só o PDF\n\nMande junto uma mensagem com o que a proposta resolve",
+   "2. Mandar e sumir\n\nCombine na mesma mensagem quando vocês voltam a conversar",
+   "3. Escrever um texto enorme\n\nTrês linhas: o que está incluso, o prazo e o próximo passo",
+   "4. Mandar na hora errada\n\nMande quando o cliente pode ler com calma",
+   "5. Começar pelo preço\n\nComece pela obra dele e deixe o valor para o fim",
+   "Mandar só o PDF: Mensagem junto\nMandar e sumir: Retorno combinado\nEscrever um texto enorme: Três linhas\nMandar na hora errada: Horário certo\nComeçar pelo preço: Obra antes do preço",
+   "Como você manda a proposta hoje?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-23",
+  "dow": "Sáb",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Vou reformar só depois do carnaval”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Vou reformar só depois do carnaval”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Tudo bem, a gente se fala em março",
+    "comentario": "Em março ele volta com outras propostas",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Depois do carnaval a agenda lota",
+    "comentario": "Pressão genérica que ele já ouviu de todos",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Posso mandar a proposta em fevereiro",
+    "comentario": "Mantém o contato, mas sem nenhum compromisso",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Fechado. Assinando agora, a sua data logo depois do carnaval fica reservada",
+    "comentario": "A data que ele quer vira motivo para decidir hoje",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Cliente com data na cabeça já decidiu fazer\n\nO que falta é garantir que seja com você"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando o cliente tiver uma data futura, ofereça reservar a data com a assinatura"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantas obras da sua lista estão marcadas para depois do carnaval?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Vou reformar só depois do carnaval”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Tudo bem, a gente se fala em março”\nEm março ele volta com outras propostas\n\nNota 2: “Depois do carnaval a agenda lota”\nPressão genérica que ele já ouviu de todos\n\nNota 5: “Posso mandar a proposta em fevereiro”\nMantém o contato, mas sem nenhum compromisso\n\nNota 10: “Fechado. Assinando agora, a sua data logo depois do carnaval fica reservada”\nA data que ele quer vira motivo para decidir hoje\n\nCliente com data na cabeça já decidiu fazer\n\nO que falta é garantir que seja com você\n\nPara usar amanhã: Quando o cliente tiver uma data futura, ofereça reservar a data com a assinatura\n\nQuantas obras da sua lista estão marcadas para depois do carnaval?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Vou reformar só depois do carnaval”",
+   "Nota 0: Tudo bem, a gente se fala em março\n\nEm março ele volta com outras propostas",
+   "Nota 2: Depois do carnaval a agenda lota\n\nPressão genérica que ele já ouviu de todos",
+   "Nota 5: Posso mandar a proposta em fevereiro\n\nMantém o contato, mas sem nenhum compromisso",
+   "Nota 10: Fechado. Assinando agora, a sua data logo depois do carnaval fica reservada\n\nA data que ele quer vira motivo para decidir hoje",
+   "Cliente com data na cabeça já decidiu fazer\n\nO que falta é garantir que seja com você",
+   "Quando o cliente tiver uma data futura, ofereça reservar a data com a assinatura",
+   "Quantas obras da sua lista estão marcadas para depois do carnaval?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-24",
+  "dow": "Dom",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Tenho um orçamento mais completo que o seu”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Tenho um orçamento mais completo que o seu”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Então incluo tudo também",
+    "comentario": "Você copiou uma proposta que nem viu",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Completo demais é enrolação",
+    "comentario": "Criticar a proposta do outro deixa você na defensiva",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "O que tem no dele que não tem no meu?",
+    "comentario": "Pergunta certa, mas sem convite para comparar junto",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Posso ver? A gente compara item por item e você decide com tudo na mesa",
+    "comentario": "Você conduz a comparação em vez de reagir a ela",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Completo, para o cliente, é o que ele consegue enxergar\n\nComparar junto mostra o que o seu tem e o outro não"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando citarem outra proposta, peça para comparar item por item com o cliente"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você compara as propostas junto com o cliente?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Tenho um orçamento mais completo que o seu”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Então incluo tudo também”\nVocê copiou uma proposta que nem viu\n\nNota 2: “Completo demais é enrolação”\nCriticar a proposta do outro deixa você na defensiva\n\nNota 5: “O que tem no dele que não tem no meu?”\nPergunta certa, mas sem convite para comparar junto\n\nNota 10: “Posso ver? A gente compara item por item e você decide com tudo na mesa”\nVocê conduz a comparação em vez de reagir a ela\n\nCompleto, para o cliente, é o que ele consegue enxergar\n\nComparar junto mostra o que o seu tem e o outro não\n\nPara usar amanhã: Quando citarem outra proposta, peça para comparar item por item com o cliente\n\nVocê compara as propostas junto com o cliente?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Tenho um orçamento mais completo que o seu”",
+   "Nota 0: Então incluo tudo também\n\nVocê copiou uma proposta que nem viu",
+   "Nota 2: Completo demais é enrolação\n\nCriticar a proposta do outro deixa você na defensiva",
+   "Nota 5: O que tem no dele que não tem no meu?\n\nPergunta certa, mas sem convite para comparar junto",
+   "Nota 10: Posso ver? A gente compara item por item e você decide com tudo na mesa\n\nVocê conduz a comparação em vez de reagir a ela",
+   "Completo, para o cliente, é o que ele consegue enxergar\n\nComparar junto mostra o que o seu tem e o outro não",
+   "Quando citarem outra proposta, peça para comparar item por item com o cliente",
+   "Você compara as propostas junto com o cliente?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-25",
+  "dow": "Seg",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Me explica de novo por que é esse valor”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Me explica de novo por que é esse valor”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "É o preço do mercado",
+    "comentario": "Resposta que não explica nada",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Já expliquei na reunião",
+    "comentario": "Ele não entendeu, e a culpa virou dele",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Mando a planilha de custos",
+    "comentario": "Detalhe demais confunde mais que explica",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Claro. São três coisas: o que você recebe, como a gente faz e o que você não vai precisar refazer",
+    "comentario": "Explicação curta, em três partes, fácil de repetir em casa",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Quem pede para explicar de novo vai repetir a explicação para alguém\n\nExplicação simples é a que chega inteira em casa"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Tenha uma explicação do seu preço em três partes que o cliente consiga repetir"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O seu cliente conseguiria explicar o seu preço para outra pessoa?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Me explica de novo por que é esse valor”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “É o preço do mercado”\nResposta que não explica nada\n\nNota 2: “Já expliquei na reunião”\nEle não entendeu, e a culpa virou dele\n\nNota 5: “Mando a planilha de custos”\nDetalhe demais confunde mais que explica\n\nNota 10: “Claro. São três coisas: o que você recebe, como a gente faz e o que você não vai precisar refazer”\nExplicação curta, em três partes, fácil de repetir em casa\n\nQuem pede para explicar de novo vai repetir a explicação para alguém\n\nExplicação simples é a que chega inteira em casa\n\nPara usar amanhã: Tenha uma explicação do seu preço em três partes que o cliente consiga repetir\n\nO seu cliente conseguiria explicar o seu preço para outra pessoa?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Me explica de novo por que é esse valor”",
+   "Nota 0: É o preço do mercado\n\nResposta que não explica nada",
+   "Nota 2: Já expliquei na reunião\n\nEle não entendeu, e a culpa virou dele",
+   "Nota 5: Mando a planilha de custos\n\nDetalhe demais confunde mais que explica",
+   "Nota 10: Claro. São três coisas: o que você recebe, como a gente faz e o que você não vai precisar refazer\n\nExplicação curta, em três partes, fácil de repetir em casa",
+   "Quem pede para explicar de novo vai repetir a explicação para alguém\n\nExplicação simples é a que chega inteira em casa",
+   "Tenha uma explicação do seu preço em três partes que o cliente consiga repetir",
+   "O seu cliente conseguiria explicar o seu preço para outra pessoa?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-26",
+  "dow": "Ter",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 coisas para fazer depois de entregar a obra para ganhar a próxima indicação",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 coisas para fazer depois de entregar a obra",
+    "destaque": "para ganhar a próxima indicação"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "A venda seguinte começa no dia da entrega",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Fotografe a obra pronta",
+    "texto": "Vira prova para o próximo cliente",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Peça uma avaliação no mesmo dia",
+    "texto": "No dia da entrega o cliente está mais satisfeito",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "Peça uma indicação com nome e telefone",
+    "texto": "Indicação vaga não vira conversa",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Ligue depois de um mês",
+    "texto": "Mostra cuidado e abre espaço para a próxima obra",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Mande o resumo da garantia",
+    "texto": "O cliente guarda e lembra de você quando precisar",
+    "rotulo1": "FAÇA",
+    "rotulo2": "POR QUÊ",
+    "aspas": false
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Fotografe a obra pronta",
+      "Fotos da obra pronta"
+     ],
+     [
+      "Peça uma avaliação no mesmo dia",
+      "Avaliação no dia"
+     ],
+     [
+      "Peça uma indicação com nome e telefone",
+      "Indicação com contato"
+     ],
+     [
+      "Ligue depois de um mês",
+      "Ligação depois de um mês"
+     ],
+     [
+      "Mande o resumo da garantia",
+      "Resumo da garantia"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "O que você faz depois de entregar uma obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 coisas para fazer depois de entregar a obra para ganhar a próxima indicação\n\nA venda seguinte começa no dia da entrega\n\n1. Fotografe a obra pronta\nVira prova para o próximo cliente\n\n2. Peça uma avaliação no mesmo dia\nNo dia da entrega o cliente está mais satisfeito\n\n3. Peça uma indicação com nome e telefone\nIndicação vaga não vira conversa\n\n4. Ligue depois de um mês\nMostra cuidado e abre espaço para a próxima obra\n\n5. Mande o resumo da garantia\nO cliente guarda e lembra de você quando precisar\n\nSalve para consultar antes da próxima negociação\n\nO que você faz depois de entregar uma obra?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 coisas para fazer depois de entregar a obra para ganhar a próxima indicação",
+   "A venda seguinte começa no dia da entrega",
+   "1. Fotografe a obra pronta\n\nVira prova para o próximo cliente",
+   "2. Peça uma avaliação no mesmo dia\n\nNo dia da entrega o cliente está mais satisfeito",
+   "3. Peça uma indicação com nome e telefone\n\nIndicação vaga não vira conversa",
+   "4. Ligue depois de um mês\n\nMostra cuidado e abre espaço para a próxima obra",
+   "5. Mande o resumo da garantia\n\nO cliente guarda e lembra de você quando precisar",
+   "Fotografe a obra pronta: Fotos da obra pronta\nPeça uma avaliação no mesmo dia: Avaliação no dia\nPeça uma indicação com nome e telefone: Indicação com contato\nLigue depois de um mês: Ligação depois de um mês\nMande o resumo da garantia: Resumo da garantia",
+   "O que você faz depois de entregar uma obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-27",
+  "dow": "Qua",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Quero falar com o dono”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Quero falar com o dono”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Vou passar para ele",
+    "comentario": "Você ensinou que a sua palavra não vale",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Quem decide aqui sou eu",
+    "comentario": "Verdade ou não, soa como disputa",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "O dono vai dizer a mesma coisa",
+    "comentario": "Pode ser, mas o cliente ouve uma recusa",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Posso resolver com você agora. O que você quer ouvir dele?",
+    "comentario": "Você descobre o pedido escondido atrás do dono",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Quem pede o dono quase sempre quer uma exceção\n\nDescobrir o pedido resolve a conversa sem tirar a sua autoridade"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Quando pedirem o dono, pergunte o que a pessoa quer resolver"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Na sua empresa, o cliente pede para falar com o dono?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Quero falar com o dono”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Vou passar para ele”\nVocê ensinou que a sua palavra não vale\n\nNota 2: “Quem decide aqui sou eu”\nVerdade ou não, soa como disputa\n\nNota 5: “O dono vai dizer a mesma coisa”\nPode ser, mas o cliente ouve uma recusa\n\nNota 10: “Posso resolver com você agora. O que você quer ouvir dele?”\nVocê descobre o pedido escondido atrás do dono\n\nQuem pede o dono quase sempre quer uma exceção\n\nDescobrir o pedido resolve a conversa sem tirar a sua autoridade\n\nPara usar amanhã: Quando pedirem o dono, pergunte o que a pessoa quer resolver\n\nNa sua empresa, o cliente pede para falar com o dono?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Quero falar com o dono”",
+   "Nota 0: Vou passar para ele\n\nVocê ensinou que a sua palavra não vale",
+   "Nota 2: Quem decide aqui sou eu\n\nVerdade ou não, soa como disputa",
+   "Nota 5: O dono vai dizer a mesma coisa\n\nPode ser, mas o cliente ouve uma recusa",
+   "Nota 10: Posso resolver com você agora. O que você quer ouvir dele?\n\nVocê descobre o pedido escondido atrás do dono",
+   "Quem pede o dono quase sempre quer uma exceção\n\nDescobrir o pedido resolve a conversa sem tirar a sua autoridade",
+   "Quando pedirem o dono, pergunte o que a pessoa quer resolver",
+   "Na sua empresa, o cliente pede para falar com o dono?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-28",
+  "dow": "Qui",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Pode vir medir de novo? Mudei de ideia”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Pode vir medir de novo? Mudei de ideia”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Claro, vou amanhã",
+    "comentario": "Visita de graça a cada mudança vira rotina",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Cada visita é cobrada",
+    "comentario": "Certo, mas dito assim parece castigo",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Vou quando der",
+    "comentario": "O cliente se sente deixado de lado",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Vou sim. Antes, me manda o que mudou para eu levar a proposta nova junto",
+    "comentario": "A nova visita já vira uma proposta para fechar",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Cliente que muda de ideia ainda está decidindo\n\nVisita com proposta pronta encurta a decisão"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Toda nova visita vai com a proposta ajustada na mão"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quantas visitas você faz até fechar uma obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Pode vir medir de novo? Mudei de ideia”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Claro, vou amanhã”\nVisita de graça a cada mudança vira rotina\n\nNota 2: “Cada visita é cobrada”\nCerto, mas dito assim parece castigo\n\nNota 5: “Vou quando der”\nO cliente se sente deixado de lado\n\nNota 10: “Vou sim. Antes, me manda o que mudou para eu levar a proposta nova junto”\nA nova visita já vira uma proposta para fechar\n\nCliente que muda de ideia ainda está decidindo\n\nVisita com proposta pronta encurta a decisão\n\nPara usar amanhã: Toda nova visita vai com a proposta ajustada na mão\n\nQuantas visitas você faz até fechar uma obra?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Pode vir medir de novo? Mudei de ideia”",
+   "Nota 0: Claro, vou amanhã\n\nVisita de graça a cada mudança vira rotina",
+   "Nota 2: Cada visita é cobrada\n\nCerto, mas dito assim parece castigo",
+   "Nota 5: Vou quando der\n\nO cliente se sente deixado de lado",
+   "Nota 10: Vou sim. Antes, me manda o que mudou para eu levar a proposta nova junto\n\nA nova visita já vira uma proposta para fechar",
+   "Cliente que muda de ideia ainda está decidindo\n\nVisita com proposta pronta encurta a decisão",
+   "Toda nova visita vai com a proposta ajustada na mão",
+   "Quantas visitas você faz até fechar uma obra?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-29",
+  "dow": "Sex",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "lista",
+  "titulo": "5 frases que fazem o cliente pedir desconto e o que dizer no lugar",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "5 frases que fazem o cliente pedir desconto",
+    "destaque": "e o que dizer no lugar"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "A REGRA ANTES DA LISTA",
+    "texto": "Muitas vezes quem abre a porta do desconto é o próprio vendedor",
+    "tam": 56,
+    "peso": 600
+   },
+   {
+    "tipo": "item",
+    "num": 1,
+    "titulo": "Esse é o preço, mas dá para conversar",
+    "texto": "“Esse é o valor da obra completa”",
+    "rotulo1": "NÃO DIGA",
+    "rotulo2": "DIGA",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 2,
+    "titulo": "Vou ver o que consigo fazer",
+    "texto": "“O que eu consigo mexer é o prazo ou a forma de pagamento”",
+    "rotulo1": "NÃO DIGA",
+    "rotulo2": "DIGA",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 3,
+    "titulo": "É um preço especial só para você",
+    "texto": "“É o mesmo preço para todos os clientes”",
+    "rotulo1": "NÃO DIGA",
+    "rotulo2": "DIGA",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 4,
+    "titulo": "Sei que está um pouco caro",
+    "texto": "“Esse valor inclui tudo de que você precisa”",
+    "rotulo1": "NÃO DIGA",
+    "rotulo2": "DIGA",
+    "aspas": true
+   },
+   {
+    "tipo": "item",
+    "num": 5,
+    "titulo": "Fecha hoje que eu melhoro",
+    "texto": "“Fechando hoje, a sua data fica reservada”",
+    "rotulo1": "NÃO DIGA",
+    "rotulo2": "DIGA",
+    "aspas": true
+   },
+   {
+    "tipo": "resumo",
+    "rotulo": "SALVE PARA CONSULTAR DEPOIS",
+    "linhas": [
+     [
+      "Esse é o preço, mas dá para conversar",
+      "Valor da obra completa"
+     ],
+     [
+      "Vou ver o que consigo fazer",
+      "Prazo ou pagamento"
+     ],
+     [
+      "É um preço especial só para você",
+      "Mesmo preço para todos"
+     ],
+     [
+      "Sei que está um pouco caro",
+      "Inclui tudo"
+     ],
+     [
+      "Fecha hoje que eu melhoro",
+      "Data reservada"
+     ]
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "Qual dessas frases você já disse esta semana?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "5 frases que fazem o cliente pedir desconto e o que dizer no lugar\n\nMuitas vezes quem abre a porta do desconto é o próprio vendedor\n\n1. “Esse é o preço, mas dá para conversar”\n“Esse é o valor da obra completa”\n\n2. “Vou ver o que consigo fazer”\n“O que eu consigo mexer é o prazo ou a forma de pagamento”\n\n3. “É um preço especial só para você”\n“É o mesmo preço para todos os clientes”\n\n4. “Sei que está um pouco caro”\n“Esse valor inclui tudo de que você precisa”\n\n5. “Fecha hoje que eu melhoro”\n“Fechando hoje, a sua data fica reservada”\n\nSalve para consultar antes da próxima negociação\n\nQual dessas frases você já disse esta semana?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "5 frases que fazem o cliente pedir desconto e o que dizer no lugar",
+   "Muitas vezes quem abre a porta do desconto é o próprio vendedor",
+   "1. Esse é o preço, mas dá para conversar\n\n“Esse é o valor da obra completa”",
+   "2. Vou ver o que consigo fazer\n\n“O que eu consigo mexer é o prazo ou a forma de pagamento”",
+   "3. É um preço especial só para você\n\n“É o mesmo preço para todos os clientes”",
+   "4. Sei que está um pouco caro\n\n“Esse valor inclui tudo de que você precisa”",
+   "5. Fecha hoje que eu melhoro\n\n“Fechando hoje, a sua data fica reservada”",
+   "Esse é o preço, mas dá para conversar: Valor da obra completa\nVou ver o que consigo fazer: Prazo ou pagamento\nÉ um preço especial só para você: Mesmo preço para todos\nSei que está um pouco caro: Inclui tudo\nFecha hoje que eu melhoro: Data reservada",
+   "Qual dessas frases você já disse esta semana?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-30",
+  "dow": "Sáb",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“O vendedor anterior me prometeu outra coisa”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“O vendedor anterior me prometeu outra coisa”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Ele não está mais aqui, não posso fazer nada",
+    "comentario": "O cliente paga pela troca de vendedor",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "Ele não podia ter prometido isso",
+    "comentario": "Você expôs a empresa, e o cliente passa a desconfiar de tudo",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Vou ver o que dá para fazer",
+    "comentario": "Sem prazo e sem resposta clara",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "Me mostra o que ficou combinado. Se está escrito, a gente cumpre",
+    "comentario": "Clareza, e a responsabilidade é da empresa, não do vendedor",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "A promessa é da empresa, não da pessoa\n\nO que está escrito se cumpre, e o que não está vira lição para o próximo combinado"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Registre por escrito tudo que for prometido ao cliente, seja quem for o vendedor"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Na sua empresa, o combinado fica escrito?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “O vendedor anterior me prometeu outra coisa”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Ele não está mais aqui, não posso fazer nada”\nO cliente paga pela troca de vendedor\n\nNota 2: “Ele não podia ter prometido isso”\nVocê expôs a empresa, e o cliente passa a desconfiar de tudo\n\nNota 5: “Vou ver o que dá para fazer”\nSem prazo e sem resposta clara\n\nNota 10: “Me mostra o que ficou combinado. Se está escrito, a gente cumpre”\nClareza, e a responsabilidade é da empresa, não do vendedor\n\nA promessa é da empresa, não da pessoa\n\nO que está escrito se cumpre, e o que não está vira lição para o próximo combinado\n\nPara usar amanhã: Registre por escrito tudo que for prometido ao cliente, seja quem for o vendedor\n\nNa sua empresa, o combinado fica escrito?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “O vendedor anterior me prometeu outra coisa”",
+   "Nota 0: Ele não está mais aqui, não posso fazer nada\n\nO cliente paga pela troca de vendedor",
+   "Nota 2: Ele não podia ter prometido isso\n\nVocê expôs a empresa, e o cliente passa a desconfiar de tudo",
+   "Nota 5: Vou ver o que dá para fazer\n\nSem prazo e sem resposta clara",
+   "Nota 10: Me mostra o que ficou combinado. Se está escrito, a gente cumpre\n\nClareza, e a responsabilidade é da empresa, não do vendedor",
+   "A promessa é da empresa, não da pessoa\n\nO que está escrito se cumpre, e o que não está vira lição para o próximo combinado",
+   "Registre por escrito tudo que for prometido ao cliente, seja quem for o vendedor",
+   "Na sua empresa, o combinado fica escrito?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
+ },
+ {
+  "dia": "2027-01-31",
+  "dow": "Dom",
+  "hora": "12:20",
+  "n": 1,
+  "publico": "compartilhar",
+  "formato": "nota",
+  "titulo": "“Já que vai demorar, me dá um desconto”",
+  "blocos": [
+   {
+    "tipo": "capa",
+    "texto": "Dando nota para o que o vendedor responde quando o cliente diz",
+    "destaque": "“Já que vai demorar, me dá um desconto”"
+   },
+   {
+    "tipo": "nota",
+    "nota": 0,
+    "fala": "Justo, dou um desconto",
+    "comentario": "Você pagou por um prazo que ele já tinha aceitado",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 2,
+    "fala": "O prazo estava no contrato",
+    "comentario": "Correto, mas frio, e o cliente sai irritado",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 5,
+    "fala": "Posso tentar adiantar",
+    "comentario": "Promessa que talvez você não consiga cumprir",
+    "aspas": true
+   },
+   {
+    "tipo": "nota",
+    "nota": 10,
+    "fala": "O prazo combinado está mantido. Se eu atrasar, aí sim a gente conversa sobre compensação",
+    "comentario": "Você separa a espera combinada do atraso de verdade",
+    "aspas": true
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "POR QUE É NOTA 10",
+    "texto": "Prazo combinado não é atraso\n\nCompensação existe para atraso de verdade, não para espera combinada"
+   },
+   {
+    "tipo": "texto",
+    "rotulo": "PARA USAR AMANHÃ",
+    "texto": "Deixe no contrato o que acontece se a obra atrasar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Você já deu desconto por um prazo que estava combinado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos",
+    "tam": 50
+   }
+  ],
+  "legenda": "Dando nota para o que o vendedor responde quando o cliente diz “Já que vai demorar, me dá um desconto”\n\nDei nota para quatro respostas, da pior para a melhor\n\nNota 0: “Justo, dou um desconto”\nVocê pagou por um prazo que ele já tinha aceitado\n\nNota 2: “O prazo estava no contrato”\nCorreto, mas frio, e o cliente sai irritado\n\nNota 5: “Posso tentar adiantar”\nPromessa que talvez você não consiga cumprir\n\nNota 10: “O prazo combinado está mantido. Se eu atrasar, aí sim a gente conversa sobre compensação”\nVocê separa a espera combinada do atraso de verdade\n\nPrazo combinado não é atraso\n\nCompensação existe para atraso de verdade, não para espera combinada\n\nPara usar amanhã: Deixe no contrato o que acontece se a obra atrasar\n\nVocê já deu desconto por um prazo que estava combinado?\n\nComente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada\n\nSiga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível\n\n#vendas #negociacao #construcaocivil",
+  "capa_numero": [],
+  "slides": [
+   "Dando nota para o que o vendedor responde quando o cliente diz “Já que vai demorar, me dá um desconto”",
+   "Nota 0: Justo, dou um desconto\n\nVocê pagou por um prazo que ele já tinha aceitado",
+   "Nota 2: O prazo estava no contrato\n\nCorreto, mas frio, e o cliente sai irritado",
+   "Nota 5: Posso tentar adiantar\n\nPromessa que talvez você não consiga cumprir",
+   "Nota 10: O prazo combinado está mantido. Se eu atrasar, aí sim a gente conversa sobre compensação\n\nVocê separa a espera combinada do atraso de verdade",
+   "Prazo combinado não é atraso\n\nCompensação existe para atraso de verdade, não para espera combinada",
+   "Deixe no contrato o que acontece se a obra atrasar",
+   "Você já deu desconto por um prazo que estava combinado?\n\nComente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+  ],
+  "tema": "escuro"
  }
 ]
