@@ -52,6 +52,7 @@ DADOS = AQUI / "docs" / "carrosseis.json"
 # 14/10/2026: o carrossel de terça e sexta, montado por carrossel_viral.py a partir do
 # Reel que passou de 2.000 views (o diário saiu do app)
 VIRAIS = AQUI / "docs" / "carrosseis_virais.json"
+FORMATOS = AQUI / "docs" / "carrosseis_formatos.json"   # A (nota) e C (lista), desde 08/12/2026
 STATE = AQUI / "state_carrossel.json"
 SAIDA = AQUI / "saida" / "carrossel"
 # 03/10/2026: Inter no lugar da Archivo. Os carrosséis estilo tweet dos grandes perfis
@@ -242,6 +243,9 @@ def desenhar_segunda_capa(texto: str, total: int) -> Image.Image:
 
 
 def renderizar(c: dict, pasta: Path) -> list[Path]:
+    if c.get("formato"):   # 07/12/2026: formatos A e C desenhados por formatos.py
+        import formatos
+        return formatos.renderizar(c, pasta)
     pasta.mkdir(parents=True, exist_ok=True)
     arquivos = []
     total = len(c["slides"])
@@ -416,12 +420,15 @@ def main() -> None:
 
     agora = datetime.now(FUSO)
     dia = args.data or agora.date().isoformat()
-    todos = carregar(DADOS, []) + carregar(VIRAIS, [])
+    todos = carregar(FORMATOS, []) + carregar(DADOS, []) + carregar(VIRAIS, [])
     for c in todos:
         c["slides"] = [re.sub(r"(?<!\.)\.([\"”]?)\s*$", r"\1", sem_pontuacao_pesada(s))
                        for s in c["slides"]]
         c["legenda"] = sem_ponto_final(garantir_cta(sem_pontuacao_pesada(c["legenda"])))
     do_dia = [c for c in todos if c["dia"] == dia]
+    # 07/12/2026 (Diego): 5 dias de A e 2 de C por semana. O do formato manda no dia dele.
+    if any(c.get("formato") for c in do_dia):
+        do_dia = [c for c in do_dia if c.get("formato")]
     if not do_dia:
         log(f"nenhum carrossel no app para {dia}")
         return

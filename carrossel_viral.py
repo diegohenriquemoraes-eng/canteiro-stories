@@ -254,6 +254,11 @@ def main() -> None:
         log(f"{dia}: o app já tem carrossel hoje (Notas), o automático não entra")
         return
 
+    formatos = Path(__file__).parent / "docs" / "carrosseis_formatos.json"
+    if formatos.exists() and any(c.get("dia") == dia for c in json.loads(formatos.read_text(encoding="utf-8"))):
+        log(f"{dia}: já há carrossel nos formatos A/C (docs/carrosseis_formatos.json), o automático não entra")
+        return
+
     feitos = json.loads(SAIDA.read_text(encoding="utf-8")) if SAIDA.exists() else []
     if any(c["dia"] == dia for c in feitos):
         log(f"{dia}: carrossel viral já montado")
