@@ -564,8 +564,9 @@ alcançados, contra ~15 do formato "Dando nota" de outubro. Agora **5 dias de A 
 8 slides) e 2 dias de C ("Lista para salvar", 9 slides), C na terça e na sexta**, sempre do tema do Reel das
 09h20 do dia. Conteúdo escrito à mão em `conteudo_formatos.py` (08/12 a 31/12), gravado em
 `docs/carrosseis_formatos.json` por `python conteudo_formatos.py` (que confere travessão, ponto e vírgula,
-ponto final, frase começando com E/Mas/Ou e CADERNO no último slide). Desenho em `formatos.py` (`TEMA`
-escuro ou claro). Dia com formato: o `carrossel.py` publica ele e o `carrossel_viral.py` não entra.
+ponto final, frase começando com E/Mas/Ou e CADERNO no último slide). Desenho em `formatos.py`. **Teste de fundo de 08 a
+21/12 (Diego, 07/12): dia sim, dia não, começando escuro** (campo `tema` de cada dia; depois de 21/12 fica escuro).
+Régua em 22/12: salvos+compartilhamentos por mil alcançados, escuro × claro, dentro do mesmo formato. Dia com formato: o `carrossel.py` publica ele e o `carrossel_viral.py` não entra.
 **Pauta de 01/01 em diante: escrever os dias novos em `conteudo_formatos.py` antes de 31/12**, senão volta o
 automático de 5 slides. Estudo e as 3 opções: `Perffec\Claude\Instagram-vendanaobra\Carrossel-3-opcoes-2026-12-07\`.
 

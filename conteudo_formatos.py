@@ -374,6 +374,10 @@ def gerar() -> list[dict]:
         c = {"dia": dia, "dow": DOW[d.weekday()], "hora": HORA, "n": 1, "publico": "compartilhar", **c,
              "capa_numero": []}
         c["slides"] = texto_dos_blocos(c["blocos"])
+        # Teste de fundo (Diego, 07/12/2026): dia sim, dia não de 08 a 21/12, começando escuro.
+        # Depois de 21/12 fica escuro até a decisão. Régua: salvos+compartilhamentos por mil alcançados.
+        idx = (d - date(2026, 12, 8)).days
+        c["tema"] = ("escuro", "claro")[idx % 2] if 0 <= idx <= 13 else "escuro"
         todos.append(c)
     return todos
 

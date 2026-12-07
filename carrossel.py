@@ -508,7 +508,10 @@ def main() -> None:
         "titulo": c["titulo"],
         "capa": variante_capa(c["dia"]),
         "slides": len(c["slides"]),
+        "formato": c.get("formato"),
+        "tema": c.get("tema"),
     }
+    st["publicados"][chave(c)] = {k: v for k, v in st["publicados"][chave(c)].items() if v is not None}
     gravar_estado(st)
     # o registro humano fica no próprio estado: publicados.md é escrito pelo
     # workflow dos stories, e dois workflows anexando no mesmo arquivo dão

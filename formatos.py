@@ -209,6 +209,8 @@ TIPOS = {"nota": nota, "texto": texto, "item": item, "resumo": resumo}
 
 
 def desenhar_todos(c: dict) -> list[Image.Image]:
+    global TEMA
+    TEMA = c.get("tema", "escuro")   # 07/12/2026: teste de fundo, dia sim, dia não até 21/12
     blocos = c["blocos"]
     total = len(blocos)
     out = []
