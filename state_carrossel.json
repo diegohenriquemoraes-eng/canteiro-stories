@@ -379,6 +379,15 @@
       "titulo": "\"Meu pedreiro instala, me vende só a peça\"",
       "capa": "tweet",
       "slides": 5
+    },
+    "2026-12-08|1": {
+      "media_id": "18103900448419496",
+      "quando": "2026-12-08T17:31:34-03:00",
+      "titulo": "5 coisas que precisam estar no seu orçamento para você não perder só por preço",
+      "capa": "tweet",
+      "slides": 9,
+      "formato": "lista",
+      "tema": "escuro"
     }
   }
 }
