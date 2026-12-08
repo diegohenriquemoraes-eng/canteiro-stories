@@ -38,7 +38,7 @@ class SlidesDaLegenda(unittest.TestCase):
         self.assertIn("1. Pagamento à vista\n2. Entrada maior", slides)
         self.assertTrue(slides[-1].startswith("Teu vendedor oferece desconto"))
         self.assertTrue(slides[-1].endswith(
-            "Comenta CADERNO que eu te envio no direct o link do Caderno do Vendedor e da Venda Blindada"))
+            "Comente RAIO X que eu envio no direct o diagnóstico grátis que mostra em qual passo você perde venda"))
         self.assertNotIn("AMOSTRA", " ".join(slides))
         texto = "\n".join(slides)
         for fora in ("Pegou a visão", "Siga o @", "Desenvolvo empresas", "#desconto"):
@@ -54,7 +54,7 @@ class SlidesDaLegenda(unittest.TestCase):
         self.assertNotEqual(c["legenda"], LEGENDA)
         self.assertIn(cv.ABERTURA, c["legenda"])
         self.assertEqual(c["hora"], "12:20")
-        self.assertIn("Comenta CADERNO", c["legenda"])
+        self.assertIn("Comente RAIO X", c["legenda"])
         self.assertNotIn("MARGEM", c["legenda"])
         self.assertNotIn("AMOSTRA", c["legenda"])
 
@@ -126,7 +126,7 @@ class Trava(unittest.TestCase):
         slides, palavra = cv.slides_da_legenda(LEGENDA_DO_DIA)
         self.assertEqual(palavra, "INDICACAO")
         self.assertEqual(cv.problemas(slides), [])
-        self.assertIn("Comenta CADERNO", slides[-1])
+        self.assertIn("Comente RAIO X", slides[-1])
         self.assertIn("Quantas indicações prometidas", slides[-1])
 
     def test_curto_demais_reprova(self):

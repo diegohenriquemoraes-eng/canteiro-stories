@@ -115,11 +115,11 @@ def reels_da_pauta(agora: datetime) -> list[dict]:
     return out
 
 
-# 30/11/2026 (pedido do Diego): o carrossel fecha com CADERNO no lugar de AMOSTRA (que valeu de 23/11
-# a 30/11). O robô vno-amostra atende a palavra e manda no direct o link do combo Caderno do
-# Vendedor + Venda Blindada.
-CTA_CADERNO = ("Isso é um pedaço do meu método de vendas em 5 passos\n\n"
-               "Comenta CADERNO que eu te envio no direct o link do Caderno do Vendedor e da Venda Blindada")
+# 08/12/2026 (pedido do Diego): o boi de piranha passa a ser o Raio-X e o carrossel fecha com RAIO X
+# (de 30/11 a 07/12 era CADERNO; de 23/11 a 30/11, AMOSTRA). A automação do ChatStart manda no direct
+# o link do Raio-X grátis a quem comenta.
+CTA_RAIOX = ("Isso é um pedaço do meu método de vendas em 5 passos\n\n"
+             "Comente RAIO X que eu envio no direct o diagnóstico grátis que mostra em qual passo você perde venda")
 
 
 def slides_da_legenda(legenda: str) -> tuple[list[str], str]:
@@ -168,10 +168,10 @@ def slides_da_legenda(legenda: str) -> tuple[list[str], str]:
     while len(corpo) + 1 > MAX_SLIDES:
         i = min(range(1, len(corpo) - 1), key=lambda k: len(corpo[k]) + len(corpo[k + 1]))
         corpo[i:i + 2] = [corpo[i] + "\n\n" + corpo[i + 1]]
-    # O último slide chama a palavra CADERNO (30/11/2026; de 23/11 a 30/11 era AMOSTRA), que o robô
-    # vno-amostra atende sozinho. A palavra do Reel ficou sem robô desde 09/11 (vno-direct pausado),
+    # O último slide chama a palavra RAIO X (08/12/2026; antes CADERNO e AMOSTRA), que a automação do
+    # ChatStart atende sozinha. A palavra do Reel ficou sem robô desde 09/11 (vno-direct pausado),
     # então "Comenta MATERIAL" no carrossel não levava a nada.
-    final = (pergunta + "\n\n" if pergunta else "") + CTA_CADERNO
+    final = (pergunta + "\n\n" if pergunta else "") + CTA_RAIOX
     return corpo + [final], palavra
 
 
@@ -215,13 +215,13 @@ def problemas(slides: list[str]) -> list[str]:
 def montar(reel: dict, dia: str, dow: str) -> dict:
     slides, palavra = slides_da_legenda(reel["caption"])
     legenda = reel["caption"]
-    # a palavra do Reel sai da legenda do carrossel e entra CADERNO (30/11/2026)
-    legenda, trocas = re.subn(r"(?m)^Comenta \S+.*$", lambda _: CTA_CADERNO, legenda, count=1)
+    # a palavra do Reel sai da legenda do carrossel e entra RAIO X (08/12/2026)
+    legenda, trocas = re.subn(r"(?m)^Comenta \S+.*$", lambda _: CTA_RAIOX, legenda, count=1)
     if not trocas:
         if "\n\nSiga o @" in legenda:
-            legenda = legenda.replace("\n\nSiga o @", "\n\n" + CTA_CADERNO + "\n\nSiga o @", 1)
+            legenda = legenda.replace("\n\nSiga o @", "\n\n" + CTA_RAIOX + "\n\nSiga o @", 1)
         else:
-            legenda += "\n\n" + CTA_CADERNO
+            legenda += "\n\n" + CTA_RAIOX
     gancho = slides[0]
     legenda = legenda.replace(gancho, gancho + "\n\n" + ABERTURA, 1) if gancho in legenda \
         else ABERTURA + "\n\n" + legenda

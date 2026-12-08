@@ -15,8 +15,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 SAIDA = AQUI / "docs" / "carrosseis_formatos.json"
 HORA = "12:20"
-CTA = "Comente CADERNO que eu envio no direct o link do Caderno do Vendedor e da Venda Blindada"
-CTA_SLIDE = "Comente CADERNO que eu envio no direct o meu método de vendas em 5 passos"
+# 08/12/2026 (Diego): o boi de piranha passa a ser o Raio-X; toda palavra de comentário é RAIO X.
+# A automação 235 do ChatStart (e a "Raio X", irmã dela) manda no direct o link do Raio-X grátis.
+CTA = "Comente RAIO X que eu envio no direct o diagnóstico grátis que mostra em qual passo você perde venda"
+CTA_SLIDE = "Comente RAIO X que eu envio no direct o diagnóstico grátis da sua venda"
 BIO = "Siga o @vendanaobra. Desenvolvo empresas da construção a vender mais e de forma previsível"
 TAGS = "#vendas #negociacao #construcaocivil"
 DOW = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"]
@@ -367,8 +369,8 @@ def conferir(c: dict) -> list[str]:
                 erros.append(f"ponto final: {linha[:60]!r}")
             if re.match(r"^(E|Mas|Ou) ", linha.strip()):
                 erros.append(f"frase começa com E/Mas/Ou: {linha[:60]!r}")
-    if "CADERNO" not in c["slides"][-1]:
-        erros.append("último slide sem CADERNO")
+    if "RAIO X" not in c["slides"][-1]:
+        erros.append("último slide sem RAIO X")
     return erros
 
 
