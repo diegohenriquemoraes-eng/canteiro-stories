@@ -89,9 +89,9 @@ FIXAS_TEXTO = {
     "caixinha-plantao-da-objecao.jpg": ("Plantão da Objeção", [
         "Qual objeção de preço travou a tua venda?",
         "Eu respondo a melhor hoje às 18h30"], "@vendanaobra · todo dia de manhã", 360),
-    "oferta-caderno.jpg": ("Caderno do Vendedor da Construção", [
-        "Criei a partir do meu método de vendas: Atração, Conexão, Diagnóstico, Oferta e Decisão",
-        "Roteiro e rotina em cada passo, do primeiro contato ao fechamento"], "@vendanaobra · toque no link", 260),
+    "oferta-caderno.jpg": ("Método Venda Blindada", [
+        "Os 5 passos da minha venda: Atração, Conexão, Diagnóstico, Oferta e Decisão",
+        "Roteiro e rotina em cada passo e o contrato que protege o que você fechou"], "@vendanaobra · toque no link", 260),
     "oferta-raio-x.jpg": ("Raio-X Comercial gratuito", [
         "Quer ver onde o teu comercial perde margem sem perceber?",
         "Você responde no celular e vê onde está o teu maior vazamento comercial"], "@vendanaobra · toque no link", 260),
