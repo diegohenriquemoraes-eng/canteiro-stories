@@ -50,3 +50,12 @@ jobs:
           args="--minutos ${{ inputs.minutos || 350 }}"
           [ "${{ inputs.ensaio }}" = "true" ] && args="$args --ensaio"
           python3 relogio.py $args
+      # 10/12/2026: o cron que acorda este vigia tambem atrasa (em 09/12 ele dormiu
+      # das 09h19 as 19h10 e o carrossel nao saiu). Antes de terminar, o vigia chama
+      # o proprio sucessor: a corrente nao depende mais do cron, que fica so como
+      # partida de emergencia. A concurrency garante um vigia por vez.
+      - name: Acordar o sucessor
+        if: success() && inputs.ensaio != true && inputs.minutos != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run relogio.yml --ref main
