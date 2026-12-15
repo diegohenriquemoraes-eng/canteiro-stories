@@ -428,6 +428,15 @@
       "slides": 8,
       "formato": "nota",
       "tema": "escuro"
+    },
+    "2026-12-15|1": {
+      "media_id": "18118551566123823",
+      "quando": "2026-12-15T12:21:13-03:00",
+      "titulo": "5 perguntas para quando o cliente diz “A loja do bairro faz por menos”",
+      "capa": "tweet",
+      "slides": 9,
+      "formato": "lista",
+      "tema": "claro"
     }
   }
 }
