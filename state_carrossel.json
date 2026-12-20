@@ -468,6 +468,15 @@
       "slides": 8,
       "formato": "nota",
       "tema": "claro"
+    },
+    "2026-12-20|1": {
+      "media_id": "18122849696007580",
+      "quando": "2026-12-20T12:21:06-03:00",
+      "titulo": "Dando nota para o que o vendedor faz quando o cliente pede desconto e some",
+      "capa": "tweet",
+      "slides": 8,
+      "formato": "nota",
+      "tema": "escuro"
     }
   }
 }
