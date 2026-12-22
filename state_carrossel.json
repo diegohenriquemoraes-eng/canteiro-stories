@@ -486,6 +486,15 @@
       "slides": 8,
       "formato": "nota",
       "tema": "claro"
+    },
+    "2026-12-22|1": {
+      "media_id": "18015386813776467",
+      "quando": "2026-12-22T12:21:12-03:00",
+      "titulo": "5 jeitos de entrar no projeto antes do concorrente",
+      "capa": "tweet",
+      "slides": 9,
+      "formato": "lista",
+      "tema": "escuro"
     }
   }
 }
